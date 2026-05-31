@@ -1,0 +1,1276 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff8c631b6c7, pid=21988, tid=12528
+#
+# JRE version: Java(TM) SE Runtime Environment (21.0.10+8) (build 21.0.10+8-LTS-217)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (21.0.10+8-LTS-217, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# Problematic frame:
+# C  [lwjgl_opengl.dll+0xb6c7]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   https://bugreport.java.com/bugreport/crash.jsp
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\lib\idea_rt.jar=56961:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 zona_fit.Main
+
+Host: 12th Gen Intel(R) Core(TM) i5-12500H, 16 cores, 7G,  Windows 11 , 64 bit Build 26100 (10.0.26100.8246)
+Time: Wed May 13 20:44:46 2026 Hora estándar central (México) elapsed time: 0.215439 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001ef2a8432c0):  JavaThread "main"             [_thread_in_native, id=12528, stack(0x0000001e8ae00000,0x0000001e8af00000) (1024K)]
+
+Stack: [0x0000001e8ae00000,0x0000001e8af00000],  sp=0x0000001e8aeff578,  free space=1021k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [lwjgl_opengl.dll+0xb6c7]
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  org.lwjgl.opengl.GL11.glPushMatrix()V+0
+j  zona_fit.Main.run()V+0
+j  zona_fit.Main.main([Ljava/lang/String;)V+7
+v  ~StubRoutines::call_stub 0x000001ef3c31100d
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x0000000000000670
+
+
+Registers:
+RAX=0x000001ef8f5ea090, RBX=0x000001ef8b4251c8, RCX=0x0000000000000000, RDX=0x0000001e8aeff5f8
+RSP=0x0000001e8aeff578, RBP=0x0000001e8aeff5e8, RSI=0x0000001e8aeffa70, RDI=0x0000001e8aeffa78
+R8 =0x0000000000000001, R9 =0x000001ef2a84b5c0, R10=0x000001ef3c31ce1c, R11=0x000000008cadd638
+R12=0x0000000000000000, R13=0x000001ef8b4251c8, R14=0x0000001e8aeff600, R15=0x000001ef2a8432c0
+RIP=0x00007ff8c631b6c7, EFLAGS=0x0000000000010287
+
+
+Register to memory mapping:
+
+RAX=0x000001ef8f5ea090 points into unknown readable memory: 0x0000000000000000 | 00 00 00 00 00 00 00 00
+RBX={method} {0x000001ef8b4251d0} 'glPushMatrix' '()V' in 'org/lwjgl/opengl/GL11'
+RCX=0x0 is null
+RDX=0x0000001e8aeff5f8 is pointing into the stack for thread: 0x000001ef2a8432c0
+RSP=0x0000001e8aeff578 is pointing into the stack for thread: 0x000001ef2a8432c0
+RBP=0x0000001e8aeff5e8 is pointing into the stack for thread: 0x000001ef2a8432c0
+RSI=0x0000001e8aeffa70 is pointing into the stack for thread: 0x000001ef2a8432c0
+RDI=0x0000001e8aeffa78 is pointing into the stack for thread: 0x000001ef2a8432c0
+R8 =0x0000000000000001 is an unknown value
+R9 =0x000001ef2a84b5c0 points into unknown readable memory: 0x0000004000000001 | 01 00 00 00 40 00 00 00
+R10=0x000001ef3c31ce1c is at code_begin+1020 in an Interpreter codelet
+native method entry point (kind = native)  [0x000001ef3c31ca20, 0x000001ef3c31d548]  2856 bytes
+R11=0x000000008cadd638 is an oop: java.lang.Class 
+{0x000000008cadd638} - klass: 'java/lang/Class'
+ - ---- fields (total size 278 words):
+ - private volatile transient 'classRedefinedCount' 'I' @12  0 (0x00000000)
+ - injected 'klass' 'J' @16  2127267115520 (0x000001ef4b003200)
+ - injected 'array_klass' 'J' @24  0 (0x0000000000000000)
+ - injected 'oop_size' 'I' @32  278 (0x00000116)
+ - injected 'static_oop_field_count' 'I' @36  0 (0x00000000)
+ - private volatile transient 'cachedConstructor' 'Ljava/lang/reflect/Constructor;' @40  null (0x00000000)
+ - private transient 'name' 'Ljava/lang/String;' @44  "org.lwjgl.opengl.GL11"{0x000000008caddef8} (0x8caddef8)
+ - private transient 'module' 'Ljava/lang/Module;' @48  a 'java/lang/Module'{0x000000008cd675d0} (0x8cd675d0)
+ - private final 'classLoader' 'Ljava/lang/ClassLoader;' @52  a 'jdk/internal/loader/ClassLoaders$AppClassLoader'{0x000000008cd67410} (0x8cd67410)
+ - private transient 'classData' 'Ljava/lang/Object;' @56  null (0x00000000)
+ - private transient 'packageName' 'Ljava/lang/String;' @60  "org.lwjgl.opengl"{0x000000008ca9da60} (0x8ca9da60)
+ - private final 'componentType' 'Ljava/lang/Class;' @64  null (0x00000000)
+ - private volatile transient 'reflectionData' 'Ljava/lang/ref/SoftReference;' @68  null (0x00000000)
+ - private volatile transient 'genericInfo' 'Lsun/reflect/generics/repository/ClassRepository;' @72  null (0x00000000)
+ - private volatile transient 'enumConstants' '[Ljava/lang/Object;' @76  null (0x00000000)
+ - private volatile transient 'enumConstantDirectory' 'Ljava/util/Map;' @80  null (0x00000000)
+ - private volatile transient 'annotationData' 'Ljava/lang/Class$AnnotationData;' @84  null (0x00000000)
+ - private volatile transient 'annotationType' 'Lsun/reflect/annotation/AnnotationType;' @88  null (0x00000000)
+ - transient 'classValueMap' 'Ljava/lang/ClassValue$ClassValueMap;' @92  null (0x00000000)
+ - injected 'protection_domain' 'Ljava/lang/Object;' @96  a 'java/security/ProtectionDomain'{0x000000008cadd458} (0x8cadd458)
+ - injected 'signers_name' 'Ljava/lang/Object;' @100  null (0x00000000)
+ - injected 'source_file' 'Ljava/lang/Object;' @104  null (0x00000000)
+ - injected '<init_lock>' 'Ljava/lang/Object;' @108  null (0x00000000)
+ - signature: Lorg/lwjgl/opengl/GL11;
+ - ---- static fields (0):
+ - public static final 'GL_ACCUM' 'I' @112  256 (0x00000100)
+ - public static final 'GL_LOAD' 'I' @116  257 (0x00000101)
+ - public static final 'GL_RETURN' 'I' @120  258 (0x00000102)
+ - public static final 'GL_MULT' 'I' @124  259 (0x00000103)
+ - public static final 'GL_ADD' 'I' @128  260 (0x00000104)
+ - public static final 'GL_NEVER' 'I' @132  512 (0x00000200)
+ - public static final 'GL_LESS' 'I' @136  513 (0x00000201)
+ - public static final 'GL_EQUAL' 'I' @140  514 (0x00000202)
+ - public static final 'GL_LEQUAL' 'I' @144  515 (0x00000203)
+ - public static final 'GL_GREATER' 'I' @148  516 (0x00000204)
+ - public static final 'GL_NOTEQUAL' 'I' @152  517 (0x00000205)
+ - public static final 'GL_GEQUAL' 'I' @156  518 (0x00000206)
+ - public static final 'GL_ALWAYS' 'I' @160  519 (0x00000207)
+ - public static final 'GL_CURRENT_BIT' 'I' @164  1 (0x00000001)
+ - public static final 'GL_POINT_BIT' 'I' @168  2 (0x00000002)
+ - public static final 'GL_LINE_BIT' 'I' @172  4 (0x00000004)
+ - public static final 'GL_POLYGON_BIT' 'I' @176  8 (0x00000008)
+ - public static final 'GL_POLYGON_STIPPLE_BIT' 'I' @180  16 (0x00000010)
+ - public static final 'GL_PIXEL_MODE_BIT' 'I' @184  32 (0x00000020)
+ - public static final 'GL_LIGHTING_BIT' 'I' @188  64 (0x00000040)
+ - public static final 'GL_FOG_BIT' 'I' @192  128 (0x00000080)
+ - public static final 'GL_DEPTH_BUFFER_BIT' 'I' @196  256 (0x00000100)
+ - public static final 'GL_ACCUM_BUFFER_BIT' 'I' @200  512 (0x00000200)
+ - public static final 'GL_STENCIL_BUFFER_BIT' 'I' @204  1024 (0x00000400)
+ - public static final 'GL_VIEWPORT_BIT' 'I' @208  2048 (0x00000800)
+ - public static final 'GL_TRANSFORM_BIT' 'I' @212  4096 (0x00001000)
+ - public static final 'GL_ENABLE_BIT' 'I' @216  8192 (0x00002000)
+ - public static final 'GL_COLOR_BUFFER_BIT' 'I' @220  16384 (0x00004000)
+ - public static final 'GL_HINT_BIT' 'I' @224  32768 (0x00008000)
+ - public static final 'GL_EVAL_BIT' 'I' @228  65536 (0x00010000)
+ - public static final 'GL_LIST_BIT' 'I' @232  131072 (0x00020000)
+ - public static final 'GL_TEXTURE_BIT' 'I' @236  262144 (0x00040000)
+ - public static final 'GL_SCISSOR_BIT' 'I' @240  524288 (0x00080000)
+ - public static final 'GL_ALL_ATTRIB_BITS' 'I' @244  1048575 (0x000fffff)
+ - public static final 'GL_POINTS' 'I' @248  0 (0x00000000)
+ - public static final 'GL_LINES' 'I' @252  1 (0x00000001)
+ - public static final 'GL_LINE_LOOP' 'I' @256  2 (0x00000002)
+ - public static final 'GL_LINE_STRIP' 'I' @260  3 (0x00000003)
+ - public static final 'GL_TRIANGLES' 'I' @264  4 (0x00000004)
+ - public static final 'GL_TRIANGLE_STRIP' 'I' @268  5 (0x00000005)
+ - public static final 'GL_TRIANGLE_FAN' 'I' @272  6 (0x00000006)
+ - public static final 'GL_QUADS' 'I' @276  7 (0x00000007)
+ - public static final 'GL_QUAD_STRIP' 'I' @280  8 (0x00000008)
+ - public static final 'GL_POLYGON' 'I' @284  9 (0x00000009)
+ - public static final 'GL_ZERO' 'I' @288  0 (0x00000000)
+ - public static final 'GL_ONE' 'I' @292  1 (0x00000001)
+ - public static final 'GL_SRC_COLOR' 'I' @296  768 (0x00000300)
+ - public static final 'GL_ONE_MINUS_SRC_COLOR' 'I' @300  769 (0x00000301)
+ - public static final 'GL_SRC_ALPHA' 'I' @304  770 (0x00000302)
+ - public static final 'GL_ONE_MINUS_SRC_ALPHA' 'I' @308  771 (0x00000303)
+ - public static final 'GL_DST_ALPHA' 'I' @312  772 (0x00000304)
+ - public static final 'GL_ONE_MINUS_DST_ALPHA' 'I' @316  773 (0x00000305)
+ - public static final 'GL_DST_COLOR' 'I' @320  774 (0x00000306)
+ - public static final 'GL_ONE_MINUS_DST_COLOR' 'I' @324  775 (0x00000307)
+ - public static final 'GL_SRC_ALPHA_SATURATE' 'I' @328  776 (0x00000308)
+ - public static final 'GL_TRUE' 'I' @332  1 (0x00000001)
+ - public static final 'GL_FALSE' 'I' @336  0 (0x00000000)
+ - public static final 'GL_CLIP_PLANE0' 'I' @340  12288 (0x00003000)
+ - public static final 'GL_CLIP_PLANE1' 'I' @344  12289 (0x00003001)
+ - public static final 'GL_CLIP_PLANE2' 'I' @348  12290 (0x00003002)
+ - public static final 'GL_CLIP_PLANE3' 'I' @352  12291 (0x00003003)
+ - public static final 'GL_CLIP_PLANE4' 'I' @356  12292 (0x00003004)
+ - public static final 'GL_CLIP_PLANE5' 'I' @360  12293 (0x00003005)
+ - public static final 'GL_BYTE' 'I' @364  5120 (0x00001400)
+ - public static final 'GL_UNSIGNED_BYTE' 'I' @368  5121 (0x00001401)
+ - public static final 'GL_SHORT' 'I' @372  5122 (0x00001402)
+ - public static final 'GL_UNSIGNED_SHORT' 'I' @376  5123 (0x00001403)
+ - public static final 'GL_INT' 'I' @380  5124 (0x00001404)
+ - public static final 'GL_UNSIGNED_INT' 'I' @384  5125 (0x00001405)
+ - public static final 'GL_FLOAT' 'I' @388  5126 (0x00001406)
+ - public static final 'GL_2_BYTES' 'I' @392  5127 (0x00001407)
+ - public static final 'GL_3_BYTES' 'I' @396  5128 (0x00001408)
+ - public static final 'GL_4_BYTES' 'I' @400  5129 (0x00001409)
+ - public static final 'GL_DOUBLE' 'I' @404  5130 (0x0000140a)
+ - public static final 'GL_NONE' 'I' @408  0 (0x00000000)
+ - public static final 'GL_FRONT_LEFT' 'I' @412  1024 (0x00000400)
+ - public static final 'GL_FRONT_RIGHT' 'I' @416  1025 (0x00000401)
+ - public static final 'GL_BACK_LEFT' 'I' @420  1026 (0x00000402)
+ - public static final 'GL_BACK_RIGHT' 'I' @424  1027 (0x00000403)
+ - public static final 'GL_FRONT' 'I' @428  1028 (0x00000404)
+ - public static final 'GL_BACK' 'I' @432  1029 (0x00000405)
+ - public static final 'GL_LEFT' 'I' @436  1030 (0x00000406)
+ - public static final 'GL_RIGHT' 'I' @440  1031 (0x00000407)
+ - public static final 'GL_FRONT_AND_BACK' 'I' @444  1032 (0x00000408)
+ - public static final 'GL_AUX0' 'I' @448  1033 (0x00000409)
+ - public static final 'GL_AUX1' 'I' @452  1034 (0x0000040a)
+ - public static final 'GL_AUX2' 'I' @456  1035 (0x0000040b)
+ - public static final 'GL_AUX3' 'I' @460  1036 (0x0000040c)
+ - public static final 'GL_NO_ERROR' 'I' @464  0 (0x00000000)
+ - public static final 'GL_INVALID_ENUM' 'I' @468  1280 (0x00000500)
+ - public static final 'GL_INVALID_VALUE' 'I' @472  1281 (0x00000501)
+ - public static final 'GL_INVALID_OPERATION' 'I' @476  1282 (0x00000502)
+ - public static final 'GL_STACK_OVERFLOW' 'I' @480  1283 (0x00000503)
+ - public static final 'GL_STACK_UNDERFLOW' 'I' @484  1284 (0x00000504)
+ - public static final 'GL_OUT_OF_MEMORY' 'I' @488  1285 (0x00000505)
+ - public static final 'GL_2D' 'I' @492  1536 (0x00000600)
+ - public static final 'GL_3D' 'I' @496  1537 (0x00000601)
+ - public static final 'GL_3D_COLOR' 'I' @500  1538 (0x00000602)
+ - public static final 'GL_3D_COLOR_TEXTURE' 'I' @504  1539 (0x00000603)
+ - public static final 'GL_4D_COLOR_TEXTURE' 'I' @508  1540 (0x00000604)
+ - public static final 'GL_PASS_THROUGH_TOKEN' 'I' @512  1792 (0x00000700)
+ - public static final 'GL_POINT_TOKEN' 'I' @516  1793 (0x00000701)
+ - public static final 'GL_LINE_TOKEN' 'I' @520  1794 (0x00000702)
+ - public static final 'GL_POLYGON_TOKEN' 'I' @524  1795 (0x00000703)
+ - public static final 'GL_BITMAP_TOKEN' 'I' @528  1796 (0x00000704)
+ - public static final 'GL_DRAW_PIXEL_TOKEN' 'I' @532  1797 (0x00000705)
+ - public static final 'GL_COPY_PIXEL_TOKEN' 'I' @536  1798 (0x00000706)
+ - public static final 'GL_LINE_RESET_TOKEN' 'I' @540  1799 (0x00000707)
+ - public static final 'GL_EXP' 'I' @544  2048 (0x00000800)
+ - public static final 'GL_EXP2' 'I' @548  2049 (0x00000801)
+ - public static final 'GL_CW' 'I' @552  2304 (0x00000900)
+ - public static final 'GL_CCW' 'I' @556  2305 (0x00000901)
+ - public static final 'GL_COEFF' 'I' @560  2560 (0x00000a00)
+ - public static final 'GL_ORDER' 'I' @564  2561 (0x00000a01)
+ - public static final 'GL_DOMAIN' 'I' @568  2562 (0x00000a02)
+ - public static final 'GL_CURRENT_COLOR' 'I' @572  2816 (0x00000b00)
+ - public static final 'GL_CURRENT_INDEX' 'I' @576  2817 (0x00000b01)
+ - public static final 'GL_CURRENT_NORMAL' 'I' @580  2818 (0x00000b02)
+ - public static final 'GL_CURRENT_TEXTURE_COORDS' 'I' @584  2819 (0x00000b03)
+ - public static final 'GL_CURRENT_RASTER_COLOR' 'I' @588  2820 (0x00000b04)
+ - public static final 'GL_CURRENT_RASTER_INDEX' 'I' @592  2821 (0x00000b05)
+ - public static final 'GL_CURRENT_RASTER_TEXTURE_COORDS' 'I' @596  2822 (0x00000b06)
+ - public static final 'GL_CURRENT_RASTER_POSITION' 'I' @600  2823 (0x00000b07)
+ - public static final 'GL_CURRENT_RASTER_POSITION_VALID' 'I' @604  2824 (0x00000b08)
+ - public static final 'GL_CURRENT_RASTER_DISTANCE' 'I' @608  2825 (0x00000b09)
+ - public static final 'GL_POINT_SMOOTH' 'I' @612  2832 (0x00000b10)
+ - public static final 'GL_POINT_SIZE' 'I' @616  2833 (0x00000b11)
+ - public static final 'GL_POINT_SIZE_RANGE' 'I' @620  2834 (0x00000b12)
+ - public static final 'GL_POINT_SIZE_GRANULARITY' 'I' @624  2835 (0x00000b13)
+ - public static final 'GL_LINE_SMOOTH' 'I' @628  2848 (0x00000b20)
+ - public static final 'GL_LINE_WIDTH' 'I' @632  2849 (0x00000b21)
+ - public static final 'GL_LINE_WIDTH_RANGE' 'I' @636  2850 (0x00000b22)
+ - public static final 'GL_LINE_WIDTH_GRANULARITY' 'I' @640  2851 (0x00000b23)
+ - public static final 'GL_LINE_STIPPLE' 'I' @644  2852 (0x00000b24)
+ - public static final 'GL_LINE_STIPPLE_PATTERN' 'I' @648  2853 (0x00000b25)
+ - public static final 'GL_LINE_STIPPLE_REPEAT' 'I' @652  2854 (0x00000b26)
+ - public static final 'GL_LIST_MODE' 'I' @656  2864 (0x00000b30)
+ - public static final 'GL_MAX_LIST_NESTING' 'I' @660  2865 (0x00000b31)
+ - public static final 'GL_LIST_BASE' 'I' @664  2866 (0x00000b32)
+ - public static final 'GL_LIST_INDEX' 'I' @668  2867 (0x00000b33)
+ - public static final 'GL_POLYGON_MODE' 'I' @672  2880 (0x00000b40)
+ - public static final 'GL_POLYGON_SMOOTH' 'I' @676  2881 (0x00000b41)
+ - public static final 'GL_POLYGON_STIPPLE' 'I' @680  2882 (0x00000b42)
+ - public static final 'GL_EDGE_FLAG' 'I' @684  2883 (0x00000b43)
+ - public static final 'GL_CULL_FACE' 'I' @688  2884 (0x00000b44)
+ - public static final 'GL_CULL_FACE_MODE' 'I' @692  2885 (0x00000b45)
+ - public static final 'GL_FRONT_FACE' 'I' @696  2886 (0x00000b46)
+ - public static final 'GL_LIGHTING' 'I' @700  2896 (0x00000b50)
+ - public static final 'GL_LIGHT_MODEL_LOCAL_VIEWER' 'I' @704  2897 (0x00000b51)
+ - public static final 'GL_LIGHT_MODEL_TWO_SIDE' 'I' @708  2898 (0x00000b52)
+ - public static final 'GL_LIGHT_MODEL_AMBIENT' 'I' @712  2899 (0x00000b53)
+ - public static final 'GL_SHADE_MODEL' 'I' @716  2900 (0x00000b54)
+ - public static final 'GL_COLOR_MATERIAL_FACE' 'I' @720  2901 (0x00000b55)
+ - public static final 'GL_COLOR_MATERIAL_PARAMETER' 'I' @724  2902 (0x00000b56)
+ - public static final 'GL_COLOR_MATERIAL' 'I' @728  2903 (0x00000b57)
+ - public static final 'GL_FOG' 'I' @732  2912 (0x00000b60)
+ - public static final 'GL_FOG_INDEX' 'I' @736  2913 (0x00000b61)
+ - public static final 'GL_FOG_DENSITY' 'I' @740  2914 (0x00000b62)
+ - public static final 'GL_FOG_START' 'I' @744  2915 (0x00000b63)
+ - public static final 'GL_FOG_END' 'I' @748  2916 (0x00000b64)
+ - public static final 'GL_FOG_MODE' 'I' @752  2917 (0x00000b65)
+ - public static final 'GL_FOG_COLOR' 'I' @756  2918 (0x00000b66)
+ - public static final 'GL_DEPTH_RANGE' 'I' @760  2928 (0x00000b70)
+ - public static final 'GL_DEPTH_TEST' 'I' @764  2929 (0x00000b71)
+ - public static final 'GL_DEPTH_WRITEMASK' 'I' @768  2930 (0x00000b72)
+ - public static final 'GL_DEPTH_CLEAR_VALUE' 'I' @772  2931 (0x00000b73)
+ - public static final 'GL_DEPTH_FUNC' 'I' @776  2932 (0x00000b74)
+ - public static final 'GL_ACCUM_CLEAR_VALUE' 'I' @780  2944 (0x00000b80)
+ - public static final 'GL_STENCIL_TEST' 'I' @784  2960 (0x00000b90)
+ - public static final 'GL_STENCIL_CLEAR_VALUE' 'I' @788  2961 (0x00000b91)
+ - public static final 'GL_STENCIL_FUNC' 'I' @792  2962 (0x00000b92)
+ - public static final 'GL_STENCIL_VALUE_MASK' 'I' @796  2963 (0x00000b93)
+ - public static final 'GL_STENCIL_FAIL' 'I' @800  2964 (0x00000b94)
+ - public static final 'GL_STENCIL_PASS_DEPTH_FAIL' 'I' @804  2965 (0x00000b95)
+ - public static final 'GL_STENCIL_PASS_DEPTH_PASS' 'I' @808  2966 (0x00000b96)
+ - public static final 'GL_STENCIL_REF' 'I' @812  2967 (0x00000b97)
+ - public static final 'GL_STENCIL_WRITEMASK' 'I' @816  2968 (0x00000b98)
+ - public static final 'GL_MATRIX_MODE' 'I' @820  2976 (0x00000ba0)
+ - public static final 'GL_NORMALIZE' 'I' @824  2977 (0x00000ba1)
+ - public static final 'GL_VIEWPORT' 'I' @828  2978 (0x00000ba2)
+ - public static final 'GL_MODELVIEW_STACK_DEPTH' 'I' @832  2979 (0x00000ba3)
+ - public static final 'GL_PROJECTION_STACK_DEPTH' 'I' @836  2980 (0x00000ba4)
+ - public static final 'GL_TEXTURE_STACK_DEPTH' 'I' @840  2981 (0x00000ba5)
+ - public static final 'GL_MODELVIEW_MATRIX' 'I' @844  2982 (0x00000ba6)
+ - public static final 'GL_PROJECTION_MATRIX' 'I' @848  2983 (0x00000ba7)
+ - public static final 'GL_TEXTURE_MATRIX' 'I' @852  2984 (0x00000ba8)
+ - public static final 'GL_ATTRIB_STACK_DEPTH' 'I' @856  2992 (0x00000bb0)
+ - public static final 'GL_CLIENT_ATTRIB_STACK_DEPTH' 'I' @860  2993 (0x00000bb1)
+ - public static final 'GL_ALPHA_TEST' 'I' @864  3008 (0x00000bc0)
+ - public static final 'GL_ALPHA_TEST_FUNC' 'I' @868  3009 (0x00000bc1)
+ - public static final 'GL_ALPHA_TEST_REF' 'I' @872  3010 (0x00000bc2)
+ - public static final 'GL_DITHER' 'I' @876  3024 (0x00000bd0)
+ - public static final 'GL_BLEND_DST' 'I' @880  3040 (0x00000be0)
+ - public static final 'GL_BLEND_SRC' 'I' @884  3041 (0x00000be1)
+ - public static final 'GL_BLEND' 'I' @888  3042 (0x00000be2)
+ - public static final 'GL_LOGIC_OP_MODE' 'I' @892  3056 (0x00000bf0)
+ - public static final 'GL_INDEX_LOGIC_OP' 'I' @896  3057 (0x00000bf1)
+ - public static final 'GL_LOGIC_OP' 'I' @900  3057 (0x00000bf1)
+ - public static final 'GL_COLOR_LOGIC_OP' 'I' @904  3058 (0x00000bf2)
+ - public static final 'GL_AUX_BUFFERS' 'I' @908  3072 (0x00000c00)
+ - public static final 'GL_DRAW_BUFFER' 'I' @912  3073 (0x00000c01)
+ - public static final 'GL_READ_BUFFER' 'I' @916  3074 (0x00000c02)
+ - public static final 'GL_SCISSOR_BOX' 'I' @920  3088 (0x00000c10)
+ - public static final 'GL_SCISSOR_TEST' 'I' @924  3089 (0x00000c11)
+ - public static final 'GL_INDEX_CLEAR_VALUE' 'I' @928  3104 (0x00000c20)
+ - public static final 'GL_INDEX_WRITEMASK' 'I' @932  3105 (0x00000c21)
+ - public static final 'GL_COLOR_CLEAR_VALUE' 'I' @936  3106 (0x00000c22)
+ - public static final 'GL_COLOR_WRITEMASK' 'I' @940  3107 (0x00000c23)
+ - public static final 'GL_INDEX_MODE' 'I' @944  3120 (0x00000c30)
+ - public static final 'GL_RGBA_MODE' 'I' @948  3121 (0x00000c31)
+ - public static final 'GL_DOUBLEBUFFER' 'I' @952  3122 (0x00000c32)
+ - public static final 'GL_STEREO' 'I' @956  3123 (0x00000c33)
+ - public static final 'GL_RENDER_MODE' 'I' @960  3136 (0x00000c40)
+ - public static final 'GL_PERSPECTIVE_CORRECTION_HINT' 'I' @964  3152 (0x00000c50)
+ - public static final 'GL_POINT_SMOOTH_HINT' 'I' @968  3153 (0x00000c51)
+ - public static final 'GL_LINE_SMOOTH_HINT' 'I' @972  3154 (0x00000c52)
+ - public static final 'GL_POLYGON_SMOOTH_HINT' 'I' @976  3155 (0x00000c53)
+ - public static final 'GL_FOG_HINT' 'I' @980  3156 (0x00000c54)
+ - public static final 'GL_TEXTURE_GEN_S' 'I' @984  3168 (0x00000c60)
+ - public static final 'GL_TEXTURE_GEN_T' 'I' @988  3169 (0x00000c61)
+ - public static final 'GL_TEXTURE_GEN_R' 'I' @992  3170 (0x00000c62)
+ - public static final 'GL_TEXTURE_GEN_Q' 'I' @996  3171 (0x00000c63)
+ - public static final 'GL_PIXEL_MAP_I_TO_I' 'I' @1000  3184 (0x00000c70)
+ - public static final 'GL_PIXEL_MAP_S_TO_S' 'I' @1004  3185 (0x00000c71)
+ - public static final 'GL_PIXEL_MAP_I_TO_R' 'I' @1008  3186 (0x00000c72)
+ - public static final 'GL_PIXEL_MAP_I_TO_G' 'I' @1012  3187 (0x00000c73)
+ - public static final 'GL_PIXEL_MAP_I_TO_B' 'I' @1016  3188 (0x00000c74)
+ - public static final 'GL_PIXEL_MAP_I_TO_A' 'I' @1020  3189 (0x00000c75)
+ - public static final 'GL_PIXEL_MAP_R_TO_R' 'I' @1024  3190 (0x00000c76)
+ - public static final 'GL_PIXEL_MAP_G_TO_G' 'I' @1028  3191 (0x00000c77)
+ - public static final 'GL_PIXEL_MAP_B_TO_B' 'I' @1032  3192 (0x00000c78)
+ - public static final 'GL_PIXEL_MAP_A_TO_A' 'I' @1036  3193 (0x00000c79)
+ - public static final 'GL_PIXEL_MAP_I_TO_I_SIZE' 'I' @1040  3248 (0x00000cb0)
+ - public static final 'GL_PIXEL_MAP_S_TO_S_SIZE' 'I' @1044  3249 (0x00000cb1)
+ - public static final 'GL_PIXEL_MAP_I_TO_R_SIZE' 'I' @1048  3250 (0x00000cb2)
+ - public static final 'GL_PIXEL_MAP_I_TO_G_SIZE' 'I' @1052  3251 (0x00000cb3)
+ - public static final 'GL_PIXEL_MAP_I_TO_B_SIZE' 'I' @1056  3252 (0x00000cb4)
+ - public static final 'GL_PIXEL_MAP_I_TO_A_SIZE' 'I' @1060  3253 (0x00000cb5)
+ - public static final 'GL_PIXEL_MAP_R_TO_R_SIZE' 'I' @1064  3254 (0x00000cb6)
+ - public static final 'GL_PIXEL_MAP_G_TO_G_SIZE' 'I' @1068  3255 (0x00000cb7)
+ - public static final 'GL_PIXEL_MAP_B_TO_B_SIZE' 'I' @1072  3256 (0x00000cb8)
+ - public static final 'GL_PIXEL_MAP_A_TO_A_SIZE' 'I' @1076  3257 (0x00000cb9)
+ - public static final 'GL_UNPACK_SWAP_BYTES' 'I' @1080  3312 (0x00000cf0)
+ - public static final 'GL_UNPACK_LSB_FIRST' 'I' @1084  3313 (0x00000cf1)
+ - public static final 'GL_UNPACK_ROW_LENGTH' 'I' @1088  3314 (0x00000cf2)
+ - public static final 'GL_UNPACK_SKIP_ROWS' 'I' @1092  3315 (0x00000cf3)
+ - public static final 'GL_UNPACK_SKIP_PIXELS' 'I' @1096  3316 (0x00000cf4)
+ - public static final 'GL_UNPACK_ALIGNMENT' 'I' @1100  3317 (0x00000cf5)
+ - public static final 'GL_PACK_SWAP_BYTES' 'I' @1104  3328 (0x00000d00)
+ - public static final 'GL_PACK_LSB_FIRST' 'I' @1108  3329 (0x00000d01)
+ - public static final 'GL_PACK_ROW_LENGTH' 'I' @1112  3330 (0x00000d02)
+ - public static final 'GL_PACK_SKIP_ROWS' 'I' @1116  3331 (0x00000d03)
+ - public static final 'GL_PACK_SKIP_PIXELS' 'I' @1120  3332 (0x00000d04)
+ - public static final 'GL_PACK_ALIGNMENT' 'I' @1124  3333 (0x00000d05)
+ - public static final 'GL_MAP_COLOR' 'I' @1128  3344 (0x00000d10)
+ - public static final 'GL_MAP_STENCIL' 'I' @1132  3345 (0x00000d11)
+ - public static final 'GL_INDEX_SHIFT' 'I' @1136  3346 (0x00000d12)
+ - public static final 'GL_INDEX_OFFSET' 'I' @1140  3347 (0x00000d13)
+ - public static final 'GL_RED_SCALE' 'I' @1144  3348 (0x00000d14)
+ - public static final 'GL_RED_BIAS' 'I' @1148  3349 (0x00000d15)
+ - public static final 'GL_ZOOM_X' 'I' @1152  3350 (0x00000d16)
+ - public static final 'GL_ZOOM_Y' 'I' @1156  3351 (0x00000d17)
+ - public static final 'GL_GREEN_SCALE' 'I' @1160  3352 (0x00000d18)
+ - public static final 'GL_GREEN_BIAS' 'I' @1164  3353 (0x00000d19)
+ - public static final 'GL_BLUE_SCALE' 'I' @1168  3354 (0x00000d1a)
+ - public static final 'GL_BLUE_BIAS' 'I' @1172  3355 (0x00000d1b)
+ - public static final 'GL_ALPHA_SCALE' 'I' @1176  3356 (0x00000d1c)
+ - public static final 'GL_ALPHA_BIAS' 'I' @1180  3357 (0x00000d1d)
+ - public static final 'GL_DEPTH_SCALE' 'I' @1184  3358 (0x00000d1e)
+ - public static final 'GL_DEPTH_BIAS' 'I' @1188  3359 (0x00000d1f)
+ - public static final 'GL_MAX_EVAL_ORDER' 'I' @1192  3376 (0x00000d30)
+ - public static final 'GL_MAX_LIGHTS' 'I' @1196  3377 (0x00000d31)
+ - public static final 'GL_MAX_CLIP_PLANES' 'I' @1200  3378 (0x00000d32)
+ - public static final 'GL_MAX_TEXTURE_SIZE' 'I' @1204  3379 (0x00000d33)
+ - public static final 'GL_MAX_PIXEL_MAP_TABLE' 'I' @1208  3380 (0x00000d34)
+ - public static final 'GL_MAX_ATTRIB_STACK_DEPTH' 'I' @1212  3381 (0x00000d35)
+ - public static final 'GL_MAX_MODELVIEW_STACK_DEPTH' 'I' @1216  3382 (0x00000d36)
+ - public static final 'GL_MAX_NAME_STACK_DEPTH' 'I' @1220  3383 (0x00000d37)
+ - public static final 'GL_MAX_PROJECTION_STACK_DEPTH' 'I' @1224  3384 (0x00000d38)
+ - public static final 'GL_MAX_TEXTURE_STACK_DEPTH' 'I' @1228  3385 (0x00000d39)
+ - public static final 'GL_MAX_VIEWPORT_DIMS' 'I' @1232  3386 (0x00000d3a)
+ - public static final 'GL_MAX_CLIENT_ATTRIB_STACK_DEPTH' 'I' @1236  3387 (0x00000d3b)
+ - public static final 'GL_SUBPIXEL_BITS' 'I' @1240  3408 (0x00000d50)
+ - public static final 'GL_INDEX_BITS' 'I' @1244  3409 (0x00000d51)
+ - public static final 'GL_RED_BITS' 'I' @1248  3410 (0x00000d52)
+ - public static final 'GL_GREEN_BITS' 'I' @1252  3411 (0x00000d53)
+ - public static final 'GL_BLUE_BITS' 'I' @1256  3412 (0x00000d54)
+ - public static final 'GL_ALPHA_BITS' 'I' @1260  3413 (0x00000d55)
+ - public static final 'GL_DEPTH_BITS' 'I' @1264  3414 (0x00000d56)
+ - public static final 'GL_STENCIL_BITS' 'I' @1268  3415 (0x00000d57)
+ - public static final 'GL_ACCUM_RED_BITS' 'I' @1272  3416 (0x00000d58)
+ - public static final 'GL_ACCUM_GREEN_BITS' 'I' @1276  3417 (0x00000d59)
+ - public static final 'GL_ACCUM_BLUE_BITS' 'I' @1280  3418 (0x00000d5a)
+ - public static final 'GL_ACCUM_ALPHA_BITS' 'I' @1284  3419 (0x00000d5b)
+ - public static final 'GL_NAME_STACK_DEPTH' 'I' @1288  3440 (0x00000d70)
+ - public static final 'GL_AUTO_NORMAL' 'I' @1292  3456 (0x00000d80)
+ - public static final 'GL_MAP1_COLOR_4' 'I' @1296  3472 (0x00000d90)
+ - public static final 'GL_MAP1_INDEX' 'I' @1300  3473 (0x00000d91)
+ - public static final 'GL_MAP1_NORMAL' 'I' @1304  3474 (0x00000d92)
+ - public static final 'GL_MAP1_TEXTURE_COORD_1' 'I' @1308  3475 (0x00000d93)
+ - public static final 'GL_MAP1_TEXTURE_COORD_2' 'I' @1312  3476 (0x00000d94)
+ - public static final 'GL_MAP1_TEXTURE_COORD_3' 'I' @1316  3477 (0x00000d95)
+ - public static final 'GL_MAP1_TEXTURE_COORD_4' 'I' @1320  3478 (0x00000d96)
+ - public static final 'GL_MAP1_VERTEX_3' 'I' @1324  3479 (0x00000d97)
+ - public static final 'GL_MAP1_VERTEX_4' 'I' @1328  3480 (0x00000d98)
+ - public static final 'GL_MAP2_COLOR_4' 'I' @1332  3504 (0x00000db0)
+ - public static final 'GL_MAP2_INDEX' 'I' @1336  3505 (0x00000db1)
+ - public static final 'GL_MAP2_NORMAL' 'I' @1340  3506 (0x00000db2)
+ - public static final 'GL_MAP2_TEXTURE_COORD_1' 'I' @1344  3507 (0x00000db3)
+ - public static final 'GL_MAP2_TEXTURE_COORD_2' 'I' @1348  3508 (0x00000db4)
+ - public static final 'GL_MAP2_TEXTURE_COORD_3' 'I' @1352  3509 (0x00000db5)
+ - public static final 'GL_MAP2_TEXTURE_COORD_4' 'I' @1356  3510 (0x00000db6)
+ - public static final 'GL_MAP2_VERTEX_3' 'I' @1360  3511 (0x00000db7)
+ - public static final 'GL_MAP2_VERTEX_4' 'I' @1364  3512 (0x00000db8)
+ - public static final 'GL_MAP1_GRID_DOMAIN' 'I' @1368  3536 (0x00000dd0)
+ - public static final 'GL_MAP1_GRID_SEGMENTS' 'I' @1372  3537 (0x00000dd1)
+ - public static final 'GL_MAP2_GRID_DOMAIN' 'I' @1376  3538 (0x00000dd2)
+ - public static final 'GL_MAP2_GRID_SEGMENTS' 'I' @1380  3539 (0x00000dd3)
+ - public static final 'GL_TEXTURE_1D' 'I' @1384  3552 (0x00000de0)
+ - public static final 'GL_TEXTURE_2D' 'I' @1388  3553 (0x00000de1)
+ - public static final 'GL_FEEDBACK_BUFFER_POINTER' 'I' @1392  3568 (0x00000df0)
+ - public static final 'GL_FEEDBACK_BUFFER_SIZE' 'I' @1396  3569 (0x00000df1)
+ - public static final 'GL_FEEDBACK_BUFFER_TYPE' 'I' @1400  3570 (0x00000df2)
+ - public static final 'GL_SELECTION_BUFFER_POINTER' 'I' @1404  3571 (0x00000df3)
+ - public static final 'GL_SELECTION_BUFFER_SIZE' 'I' @1408  3572 (0x00000df4)
+ - public static final 'GL_TEXTURE_WIDTH' 'I' @1412  4096 (0x00001000)
+ - public static final 'GL_TEXTURE_HEIGHT' 'I' @1416  4097 (0x00001001)
+ - public static final 'GL_TEXTURE_INTERNAL_FORMAT' 'I' @1420  4099 (0x00001003)
+ - public static final 'GL_TEXTURE_COMPONENTS' 'I' @1424  4099 (0x00001003)
+ - public static final 'GL_TEXTURE_BORDER_COLOR' 'I' @1428  4100 (0x00001004)
+ - public static final 'GL_TEXTURE_BORDER' 'I' @1432  4101 (0x00001005)
+ - public static final 'GL_DONT_CARE' 'I' @1436  4352 (0x00001100)
+ - public static final 'GL_FASTEST' 'I' @1440  4353 (0x00001101)
+ - public static final 'GL_NICEST' 'I' @1444  4354 (0x00001102)
+ - public static final 'GL_LIGHT0' 'I' @1448  16384 (0x00004000)
+ - public static final 'GL_LIGHT1' 'I' @1452  16385 (0x00004001)
+ - public static final 'GL_LIGHT2' 'I' @1456  16386 (0x00004002)
+ - public static final 'GL_LIGHT3' 'I' @1460  16387 (0x00004003)
+ - public static final 'GL_LIGHT4' 'I' @1464  16388 (0x00004004)
+ - public static final 'GL_LIGHT5' 'I' @1468  16389 (0x00004005)
+ - public static final 'GL_LIGHT6' 'I' @1472  16390 (0x00004006)
+ - public static final 'GL_LIGHT7' 'I' @1476  16391 (0x00004007)
+ - public static final 'GL_AMBIENT' 'I' @1480  4608 (0x00001200)
+ - public static final 'GL_DIFFUSE' 'I' @1484  4609 (0x00001201)
+ - public static final 'GL_SPECULAR' 'I' @1488  4610 (0x00001202)
+ - public static final 'GL_POSITION' 'I' @1492  4611 (0x00001203)
+ - public static final 'GL_SPOT_DIRECTION' 'I' @1496  4612 (0x00001204)
+ - public static final 'GL_SPOT_EXPONENT' 'I' @1500  4613 (0x00001205)
+ - public static final 'GL_SPOT_CUTOFF' 'I' @1504  4614 (0x00001206)
+ - public static final 'GL_CONSTANT_ATTENUATION' 'I' @1508  4615 (0x00001207)
+ - public static final 'GL_LINEAR_ATTENUATION' 'I' @1512  4616 (0x00001208)
+ - public static final 'GL_QUADRATIC_ATTENUATION' 'I' @1516  4617 (0x00001209)
+ - public static final 'GL_COMPILE' 'I' @1520  4864 (0x00001300)
+ - public static final 'GL_COMPILE_AND_EXECUTE' 'I' @1524  4865 (0x00001301)
+ - public static final 'GL_CLEAR' 'I' @1528  5376 (0x00001500)
+ - public static final 'GL_AND' 'I' @1532  5377 (0x00001501)
+ - public static final 'GL_AND_REVERSE' 'I' @1536  5378 (0x00001502)
+ - public static final 'GL_COPY' 'I' @1540  5379 (0x00001503)
+ - public static final 'GL_AND_INVERTED' 'I' @1544  5380 (0x00001504)
+ - public static final 'GL_NOOP' 'I' @1548  5381 (0x00001505)
+ - public static final 'GL_XOR' 'I' @1552  5382 (0x00001506)
+ - public static final 'GL_OR' 'I' @1556  5383 (0x00001507)
+ - public static final 'GL_NOR' 'I' @1560  5384 (0x00001508)
+ - public static final 'GL_EQUIV' 'I' @1564  5385 (0x00001509)
+ - public static final 'GL_INVERT' 'I' @1568  5386 (0x0000150a)
+ - public static final 'GL_OR_REVERSE' 'I' @1572  5387 (0x0000150b)
+ - public static final 'GL_COPY_INVERTED' 'I' @1576  5388 (0x0000150c)
+ - public static final 'GL_OR_INVERTED' 'I' @1580  5389 (0x0000150d)
+ - public static final 'GL_NAND' 'I' @1584  5390 (0x0000150e)
+ - public static final 'GL_SET' 'I' @1588  5391 (0x0000150f)
+ - public static final 'GL_EMISSION' 'I' @1592  5632 (0x00001600)
+ - public static final 'GL_SHININESS' 'I' @1596  5633 (0x00001601)
+ - public static final 'GL_AMBIENT_AND_DIFFUSE' 'I' @1600  5634 (0x00001602)
+ - public static final 'GL_COLOR_INDEXES' 'I' @1604  5635 (0x00001603)
+ - public static final 'GL_MODELVIEW' 'I' @1608  5888 (0x00001700)
+ - public static final 'GL_PROJECTION' 'I' @1612  5889 (0x00001701)
+ - public static final 'GL_TEXTURE' 'I' @1616  5890 (0x00001702)
+ - public static final 'GL_COLOR' 'I' @1620  6144 (0x00001800)
+ - public static final 'GL_DEPTH' 'I' @1624  6145 (0x00001801)
+ - public static final 'GL_STENCIL' 'I' @1628  6146 (0x00001802)
+ - public static final 'GL_COLOR_INDEX' 'I' @1632  6400 (0x00001900)
+ - public static final 'GL_STENCIL_INDEX' 'I' @1636  6401 (0x00001901)
+ - public static final 'GL_DEPTH_COMPONENT' 'I' @1640  6402 (0x00001902)
+ - public static final 'GL_RED' 'I' @1644  6403 (0x00001903)
+ - public static final 'GL_GREEN' 'I' @1648  6404 (0x00001904)
+ - public static final 'GL_BLUE' 'I' @1652  6405 (0x00001905)
+ - public static final 'GL_ALPHA' 'I' @1656  6406 (0x00001906)
+ - public static final 'GL_RGB' 'I' @1660  6407 (0x00001907)
+ - public static final 'GL_RGBA' 'I' @1664  6408 (0x00001908)
+ - public static final 'GL_LUMINANCE' 'I' @1668  6409 (0x00001909)
+ - public static final 'GL_LUMINANCE_ALPHA' 'I' @1672  6410 (0x0000190a)
+ - public static final 'GL_BITMAP' 'I' @1676  6656 (0x00001a00)
+ - public static final 'GL_POINT' 'I' @1680  6912 (0x00001b00)
+ - public static final 'GL_LINE' 'I' @1684  6913 (0x00001b01)
+ - public static final 'GL_FILL' 'I' @1688  6914 (0x00001b02)
+ - public static final 'GL_RENDER' 'I' @1692  7168 (0x00001c00)
+ - public static final 'GL_FEEDBACK' 'I' @1696  7169 (0x00001c01)
+ - public static final 'GL_SELECT' 'I' @1700  7170 (0x00001c02)
+ - public static final 'GL_FLAT' 'I' @1704  7424 (0x00001d00)
+ - public static final 'GL_SMOOTH' 'I' @1708  7425 (0x00001d01)
+ - public static final 'GL_KEEP' 'I' @1712  7680 (0x00001e00)
+ - public static final 'GL_REPLACE' 'I' @1716  7681 (0x00001e01)
+ - public static final 'GL_INCR' 'I' @1720  7682 (0x00001e02)
+ - public static final 'GL_DECR' 'I' @1724  7683 (0x00001e03)
+ - public static final 'GL_VENDOR' 'I' @1728  7936 (0x00001f00)
+ - public static final 'GL_RENDERER' 'I' @1732  7937 (0x00001f01)
+ - public static final 'GL_VERSION' 'I' @1736  7938 (0x00001f02)
+ - public static final 'GL_EXTENSIONS' 'I' @1740  7939 (0x00001f03)
+ - public static final 'GL_S' 'I' @1744  8192 (0x00002000)
+ - public static final 'GL_T' 'I' @1748  8193 (0x00002001)
+ - public static final 'GL_R' 'I' @1752  8194 (0x00002002)
+ - public static final 'GL_Q' 'I' @1756  8195 (0x00002003)
+ - public static final 'GL_MODULATE' 'I' @1760  8448 (0x00002100)
+ - public static final 'GL_DECAL' 'I' @1764  8449 (0x00002101)
+ - public static final 'GL_TEXTURE_ENV_MODE' 'I' @1768  8704 (0x00002200)
+ - public static final 'GL_TEXTURE_ENV_COLOR' 'I' @1772  8705 (0x00002201)
+ - public static final 'GL_TEXTURE_ENV' 'I' @1776  8960 (0x00002300)
+ - public static final 'GL_EYE_LINEAR' 'I' @1780  9216 (0x00002400)
+ - public static final 'GL_OBJECT_LINEAR' 'I' @1784  9217 (0x00002401)
+ - public static final 'GL_SPHERE_MAP' 'I' @1788  9218 (0x00002402)
+ - public static final 'GL_TEXTURE_GEN_MODE' 'I' @1792  9472 (0x00002500)
+ - public static final 'GL_OBJECT_PLANE' 'I' @1796  9473 (0x00002501)
+ - public static final 'GL_EYE_PLANE' 'I' @1800  9474 (0x00002502)
+ - public static final 'GL_NEAREST' 'I' @1804  9728 (0x00002600)
+ - public static final 'GL_LINEAR' 'I' @1808  9729 (0x00002601)
+ - public static final 'GL_NEAREST_MIPMAP_NEAREST' 'I' @1812  9984 (0x00002700)
+ - public static final 'GL_LINEAR_MIPMAP_NEAREST' 'I' @1816  9985 (0x00002701)
+ - public static final 'GL_NEAREST_MIPMAP_LINEAR' 'I' @1820  9986 (0x00002702)
+ - public static final 'GL_LINEAR_MIPMAP_LINEAR' 'I' @1824  9987 (0x00002703)
+ - public static final 'GL_TEXTURE_MAG_FILTER' 'I' @1828  10240 (0x00002800)
+ - public static final 'GL_TEXTURE_MIN_FILTER' 'I' @1832  10241 (0x00002801)
+ - public static final 'GL_TEXTURE_WRAP_S' 'I' @1836  10242 (0x00002802)
+ - public static final 'GL_TEXTURE_WRAP_T' 'I' @1840  10243 (0x00002803)
+ - public static final 'GL_CLAMP' 'I' @1844  10496 (0x00002900)
+ - public static final 'GL_REPEAT' 'I' @1848  10497 (0x00002901)
+ - public static final 'GL_CLIENT_PIXEL_STORE_BIT' 'I' @1852  1 (0x00000001)
+ - public static final 'GL_CLIENT_VERTEX_ARRAY_BIT' 'I' @1856  2 (0x00000002)
+ - public static final 'GL_CLIENT_ALL_ATTRIB_BITS' 'I' @1860  -1 (0xffffffff)
+ - public static final 'GL_POLYGON_OFFSET_FACTOR' 'I' @1864  32824 (0x00008038)
+ - public static final 'GL_POLYGON_OFFSET_UNITS' 'I' @1868  10752 (0x00002a00)
+ - public static final 'GL_POLYGON_OFFSET_POINT' 'I' @1872  10753 (0x00002a01)
+ - public static final 'GL_POLYGON_OFFSET_LINE' 'I' @1876  10754 (0x00002a02)
+ - public static final 'GL_POLYGON_OFFSET_FILL' 'I' @1880  32823 (0x00008037)
+ - public static final 'GL_ALPHA4' 'I' @1884  32827 (0x0000803b)
+ - public static final 'GL_ALPHA8' 'I' @1888  32828 (0x0000803c)
+ - public static final 'GL_ALPHA12' 'I' @1892  32829 (0x0000803d)
+ - public static final 'GL_ALPHA16' 'I' @1896  32830 (0x0000803e)
+ - public static final 'GL_LUMINANCE4' 'I' @1900  32831 (0x0000803f)
+ - public static final 'GL_LUMINANCE8' 'I' @1904  32832 (0x00008040)
+ - public static final 'GL_LUMINANCE12' 'I' @1908  32833 (0x00008041)
+ - public static final 'GL_LUMINANCE16' 'I' @1912  32834 (0x00008042)
+ - public static final 'GL_LUMINANCE4_ALPHA4' 'I' @1916  32835 (0x00008043)
+ - public static final 'GL_LUMINANCE6_ALPHA2' 'I' @1920  32836 (0x00008044)
+ - public static final 'GL_LUMINANCE8_ALPHA8' 'I' @1924  32837 (0x00008045)
+ - public static final 'GL_LUMINANCE12_ALPHA4' 'I' @1928  32838 (0x00008046)
+ - public static final 'GL_LUMINANCE12_ALPHA12' 'I' @1932  32839 (0x00008047)
+ - public static final 'GL_LUMINANCE16_ALPHA16' 'I' @1936  32840 (0x00008048)
+ - public static final 'GL_INTENSITY' 'I' @1940  32841 (0x00008049)
+ - public static final 'GL_INTENSITY4' 'I' @1944  32842 (0x0000804a)
+ - public static final 'GL_INTENSITY8' 'I' @1948  32843 (0x0000804b)
+ - public static final 'GL_INTENSITY12' 'I' @1952  32844 (0x0000804c)
+ - public static final 'GL_INTENSITY16' 'I' @1956  32845 (0x0000804d)
+ - public static final 'GL_R3_G3_B2' 'I' @1960  10768 (0x00002a10)
+ - public static final 'GL_RGB4' 'I' @1964  32847 (0x0000804f)
+ - public static final 'GL_RGB5' 'I' @1968  32848 (0x00008050)
+ - public static final 'GL_RGB8' 'I' @1972  32849 (0x00008051)
+ - public static final 'GL_RGB10' 'I' @1976  32850 (0x00008052)
+ - public static final 'GL_RGB12' 'I' @1980  32851 (0x00008053)
+ - public static final 'GL_RGB16' 'I' @1984  32852 (0x00008054)
+ - public static final 'GL_RGBA2' 'I' @1988  32853 (0x00008055)
+ - public static final 'GL_RGBA4' 'I' @1992  32854 (0x00008056)
+ - public static final 'GL_RGB5_A1' 'I' @1996  32855 (0x00008057)
+ - public static final 'GL_RGBA8' 'I' @2000  32856 (0x00008058)
+ - public static final 'GL_RGB10_A2' 'I' @2004  32857 (0x00008059)
+ - public static final 'GL_RGBA12' 'I' @2008  32858 (0x0000805a)
+ - public static final 'GL_RGBA16' 'I' @2012  32859 (0x0000805b)
+ - public static final 'GL_TEXTURE_RED_SIZE' 'I' @2016  32860 (0x0000805c)
+ - public static final 'GL_TEXTURE_GREEN_SIZE' 'I' @2020  32861 (0x0000805d)
+ - public static final 'GL_TEXTURE_BLUE_SIZE' 'I' @2024  32862 (0x0000805e)
+ - public static final 'GL_TEXTURE_ALPHA_SIZE' 'I' @2028  32863 (0x0000805f)
+ - public static final 'GL_TEXTURE_LUMINANCE_SIZE' 'I' @2032  32864 (0x00008060)
+ - public static final 'GL_TEXTURE_INTENSITY_SIZE' 'I' @2036  32865 (0x00008061)
+ - public static final 'GL_PROXY_TEXTURE_1D' 'I' @2040  32867 (0x00008063)
+ - public static final 'GL_PROXY_TEXTURE_2D' 'I' @2044  32868 (0x00008064)
+ - public static final 'GL_TEXTURE_PRIORITY' 'I' @2048  32870 (0x00008066)
+ - public static final 'GL_TEXTURE_RESIDENT' 'I' @2052  32871 (0x00008067)
+ - public static final 'GL_TEXTURE_BINDING_1D' 'I' @2056  32872 (0x00008068)
+ - public static final 'GL_TEXTURE_BINDING_2D' 'I' @2060  32873 (0x00008069)
+ - public static final 'GL_VERTEX_ARRAY' 'I' @2064  32884 (0x00008074)
+ - public static final 'GL_NORMAL_ARRAY' 'I' @2068  32885 (0x00008075)
+ - public static final 'GL_COLOR_ARRAY' 'I' @2072  32886 (0x00008076)
+ - public static final 'GL_INDEX_ARRAY' 'I' @2076  32887 (0x00008077)
+ - public static final 'GL_TEXTURE_COORD_ARRAY' 'I' @2080  32888 (0x00008078)
+ - public static final 'GL_EDGE_FLAG_ARRAY' 'I' @2084  32889 (0x00008079)
+ - public static final 'GL_VERTEX_ARRAY_SIZE' 'I' @2088  32890 (0x0000807a)
+ - public static final 'GL_VERTEX_ARRAY_TYPE' 'I' @2092  32891 (0x0000807b)
+ - public static final 'GL_VERTEX_ARRAY_STRIDE' 'I' @2096  32892 (0x0000807c)
+ - public static final 'GL_NORMAL_ARRAY_TYPE' 'I' @2100  32894 (0x0000807e)
+ - public static final 'GL_NORMAL_ARRAY_STRIDE' 'I' @2104  32895 (0x0000807f)
+ - public static final 'GL_COLOR_ARRAY_SIZE' 'I' @2108  32897 (0x00008081)
+ - public static final 'GL_COLOR_ARRAY_TYPE' 'I' @2112  32898 (0x00008082)
+ - public static final 'GL_COLOR_ARRAY_STRIDE' 'I' @2116  32899 (0x00008083)
+ - public static final 'GL_INDEX_ARRAY_TYPE' 'I' @2120  32901 (0x00008085)
+ - public static final 'GL_INDEX_ARRAY_STRIDE' 'I' @2124  32902 (0x00008086)
+ - public static final 'GL_TEXTURE_COORD_ARRAY_SIZE' 'I' @2128  32904 (0x00008088)
+ - public static final 'GL_TEXTURE_COORD_ARRAY_TYPE' 'I' @2132  32905 (0x00008089)
+ - public static final 'GL_TEXTURE_COORD_ARRAY_STRIDE' 'I' @2136  32906 (0x0000808a)
+ - public static final 'GL_EDGE_FLAG_ARRAY_STRIDE' 'I' @2140  32908 (0x0000808c)
+ - public static final 'GL_VERTEX_ARRAY_POINTER' 'I' @2144  32910 (0x0000808e)
+ - public static final 'GL_NORMAL_ARRAY_POINTER' 'I' @2148  32911 (0x0000808f)
+ - public static final 'GL_COLOR_ARRAY_POINTER' 'I' @2152  32912 (0x00008090)
+ - public static final 'GL_INDEX_ARRAY_POINTER' 'I' @2156  32913 (0x00008091)
+ - public static final 'GL_TEXTURE_COORD_ARRAY_POINTER' 'I' @2160  32914 (0x00008092)
+ - public static final 'GL_EDGE_FLAG_ARRAY_POINTER' 'I' @2164  32915 (0x00008093)
+ - public static final 'GL_V2F' 'I' @2168  10784 (0x00002a20)
+ - public static final 'GL_V3F' 'I' @2172  10785 (0x00002a21)
+ - public static final 'GL_C4UB_V2F' 'I' @2176  10786 (0x00002a22)
+ - public static final 'GL_C4UB_V3F' 'I' @2180  10787 (0x00002a23)
+ - public static final 'GL_C3F_V3F' 'I' @2184  10788 (0x00002a24)
+ - public static final 'GL_N3F_V3F' 'I' @2188  10789 (0x00002a25)
+ - public static final 'GL_C4F_N3F_V3F' 'I' @2192  10790 (0x00002a26)
+ - public static final 'GL_T2F_V3F' 'I' @2196  10791 (0x00002a27)
+ - public static final 'GL_T4F_V4F' 'I' @2200  10792 (0x00002a28)
+ - public static final 'GL_T2F_C4UB_V3F' 'I' @2204  10793 (0x00002a29)
+ - public static final 'GL_T2F_C3F_V3F' 'I' @2208  10794 (0x00002a2a)
+ - public static final 'GL_T2F_N3F_V3F' 'I' @2212  10795 (0x00002a2b)
+ - public static final 'GL_T2F_C4F_N3F_V3F' 'I' @2216  10796 (0x00002a2c)
+ - public static final 'GL_T4F_C4F_N3F_V4F' 'I' @2220  10797 (0x00002a2d)
+R12=0x0 is null
+R13={method} {0x000001ef8b4251d0} 'glPushMatrix' '()V' in 'org/lwjgl/opengl/GL11'
+R14=0x0000001e8aeff600 is pointing into the stack for thread: 0x000001ef2a8432c0
+R15=0x000001ef2a8432c0 is a thread
+
+Top of Stack: (sp=0x0000001e8aeff578)
+0x0000001e8aeff578:   000001ef3c31ce4b 0000001e8aeffa70
+0x0000001e8aeff588:   000001ef2a8432c0 000001ef8b408f68
+0x0000001e8aeff598:   000001ef3c31cadf 0000001e8aeff5a0
+0x0000001e8aeff5a8:   000001ef8b4251c8 0000000000000003
+0x0000001e8aeff5b8:   000001ef8b440000 0000000000000000
+0x0000001e8aeff5c8:   000000008cadd638 000001ef8b4251c8
+0x0000001e8aeff5d8:   0000000000000000 0000001e8aeff608
+0x0000001e8aeff5e8:   0000001e8aeff650 000001ef3c318860
+0x0000001e8aeff5f8:   000000008cadd638 000001ef3c31a3d7
+0x0000001e8aeff608:   0000001e8aeff608 000001ef8b408f30
+0x0000001e8aeff618:   0000000000000002 000001ef8b409338
+0x0000001e8aeff628:   0000000000000000 000000008ca9c8a0
+0x0000001e8aeff638:   000001ef8b408f68 0000001e8aeff608
+0x0000001e8aeff648:   0000001e8aeff660 0000001e8aeff6b0
+0x0000001e8aeff658:   000001ef3c318860 000000008ca9cd28
+0x0000001e8aeff668:   0000001e8aeff668 000001ef8b408e87
+0x0000001e8aeff678:   0000000000000002 000001ef8b409338
+0x0000001e8aeff688:   0000000000000000 000000008ca9c8a0
+0x0000001e8aeff698:   000001ef8b408ea0 0000001e8aeff660
+0x0000001e8aeff6a8:   0000001e8aeff6c0 0000001e8aeff8a0
+0x0000001e8aeff6b8:   000001ef3c31100d 000000008ca9cd18
+0x0000001e8aeff6c8:   0000000000000040 0000000000000000
+0x0000001e8aeff6d8:   0000000000000000 0000001e8aeff9c0
+0x0000001e8aeff6e8:   000001ef2a810000 0000001e8aeff8f0
+0x0000001e8aeff6f8:   00007ff8e6d9cd14 0000000000000002
+0x0000001e8aeff708:   0000000000000000 0000001e8aeff9c0
+0x0000001e8aeff718:   000001ef2a810000 0000001e8aeff920
+0x0000001e8aeff728:   00007ff8e6d9cd14 0000000000000002
+0x0000001e8aeff738:   0000000000000000 0000000000000000
+0x0000001e8aeff748:   0000000000000000 0000000000000000
+0x0000001e8aeff758:   00007fffe684be5d 0000000000000000
+0x0000001e8aeff768:   0000000000000000 0000000000000000 
+
+Instructions: (pc=0x00007ff8c631b6c7)
+0x00007ff8c631b5c7:   8b c8 48 8b 50 18 48 ff a2 08 06 00 00 cc cc cc
+0x00007ff8c631b5d7:   cc cc cc cc cc cc cc cc cc 48 8b 01 0f 28 cb 0f
+0x00007ff8c631b5e7:   28 c2 48 8b 48 18 48 ff a1 10 06 00 00 cc cc cc
+0x00007ff8c631b5f7:   cc cc cc cc cc cc cc cc cc 48 8b 01 49 8b c8 48
+0x00007ff8c631b607:   8b 50 18 48 ff a2 30 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b617:   cc cc cc cc cc cc cc cc cc 48 8b 01 41 8b c8 48
+0x00007ff8c631b627:   8b 50 18 48 ff a2 38 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b637:   cc cc cc cc cc cc cc cc cc 48 8b 01 41 8b c8 48
+0x00007ff8c631b647:   8b 50 18 48 ff a2 40 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b657:   cc cc cc cc cc cc cc cc cc 48 8b 01 48 8b 48 18
+0x00007ff8c631b667:   48 ff a1 48 06 00 00 cc cc 48 8b 01 48 8b 48 18
+0x00007ff8c631b677:   48 ff a1 50 06 00 00 cc cc 48 8b 01 48 8b 48 18
+0x00007ff8c631b687:   48 ff a1 58 06 00 00 cc cc 48 8b 01 48 8b 48 18
+0x00007ff8c631b697:   48 ff a1 60 06 00 00 cc cc 48 8b 01 45 8b d8 4c
+0x00007ff8c631b6a7:   8b 44 24 28 49 8b d1 41 8b cb 4c 8b 50 18 49 ff
+0x00007ff8c631b6b7:   a2 68 06 00 00 cc cc cc cc 48 8b 01 48 8b 48 18
+0x00007ff8c631b6c7:   48 ff a1 70 06 00 00 cc cc 48 8b 01 41 8b c8 48
+0x00007ff8c631b6d7:   8b 50 18 48 ff a2 78 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b6e7:   cc cc cc cc cc cc cc cc cc 48 8b 01 41 8b d1 41
+0x00007ff8c631b6f7:   8b c8 4c 8b 50 18 49 ff a2 80 06 00 00 cc cc cc
+0x00007ff8c631b707:   cc cc cc cc cc cc cc cc cc 48 8b 01 41 0f b7 d1
+0x00007ff8c631b717:   41 0f b7 c8 4c 8b 50 18 49 ff a2 88 06 00 00 cc
+0x00007ff8c631b727:   cc cc cc cc cc cc cc cc cc 48 8b 01 0f 28 cb 0f
+0x00007ff8c631b737:   28 c2 48 8b 48 18 48 ff a1 90 06 00 00 cc cc cc
+0x00007ff8c631b747:   cc cc cc cc cc cc cc cc cc 48 8b 01 0f 28 cb 0f
+0x00007ff8c631b757:   28 c2 48 8b 48 18 48 ff a1 98 06 00 00 cc cc cc
+0x00007ff8c631b767:   cc cc cc cc cc cc cc cc cc 48 8b 01 49 8b c8 48
+0x00007ff8c631b777:   8b 50 18 48 ff a2 a0 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b787:   cc cc cc cc cc cc cc cc cc 48 8b 01 49 8b c8 48
+0x00007ff8c631b797:   8b 50 18 48 ff a2 a8 06 00 00 cc cc cc cc cc cc
+0x00007ff8c631b7a7:   cc cc cc cc cc cc cc cc cc 48 8b 01 49 8b c8 48
+0x00007ff8c631b7b7:   8b 50 18 48 ff a2 b0 06 00 00 cc cc cc cc cc cc 
+
+
+Stack slot to memory mapping:
+
+stack at sp + 0 slots: 0x000001ef3c31ce4b is at code_begin+1067 in an Interpreter codelet
+native method entry point (kind = native)  [0x000001ef3c31ca20, 0x000001ef3c31d548]  2856 bytes
+stack at sp + 1 slots: 0x0000001e8aeffa70 is pointing into the stack for thread: 0x000001ef2a8432c0
+stack at sp + 2 slots: 0x000001ef2a8432c0 is a thread
+stack at sp + 3 slots: {method} {0x000001ef8b408f70} 'run' '()V' in 'zona_fit/Main'
+stack at sp + 4 slots: 0x000001ef3c31cadf is at code_begin+191 in an Interpreter codelet
+native method entry point (kind = native)  [0x000001ef3c31ca20, 0x000001ef3c31d548]  2856 bytes
+stack at sp + 5 slots: 0x0000001e8aeff5a0 is pointing into the stack for thread: 0x000001ef2a8432c0
+stack at sp + 6 slots: {method} {0x000001ef8b4251d0} 'glPushMatrix' '()V' in 'org/lwjgl/opengl/GL11'
+stack at sp + 7 slots: 0x0000000000000003 is an unknown value
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x000001ef8f2a1870, length=17, elements={
+0x000001ef2a8432c0, 0x000001ef49d721a0, 0x000001ef49d78c20, 0x000001ef49d7cd70,
+0x000001ef49d7d7d0, 0x000001ef49d80db0, 0x000001ef49d8c8f0, 0x000001ef49d97530,
+0x000001ef49d9c000, 0x000001ef8f098a70, 0x000001ef8f140940, 0x000001ef8f1451b0,
+0x000001ef8f1482b0, 0x000001ef8f175060, 0x000001ef8f238b00, 0x000001ef8f2a4d80,
+0x000001ef8f2a9800
+}
+
+Java Threads: ( => current thread )
+=>0x000001ef2a8432c0 JavaThread "main"                              [_thread_in_native, id=12528, stack(0x0000001e8ae00000,0x0000001e8af00000) (1024K)]
+  0x000001ef49d721a0 JavaThread "Reference Handler"          daemon [_thread_blocked, id=10160, stack(0x0000001e8b600000,0x0000001e8b700000) (1024K)]
+  0x000001ef49d78c20 JavaThread "Finalizer"                  daemon [_thread_blocked, id=10116, stack(0x0000001e8b700000,0x0000001e8b800000) (1024K)]
+  0x000001ef49d7cd70 JavaThread "Signal Dispatcher"          daemon [_thread_blocked, id=23368, stack(0x0000001e8b800000,0x0000001e8b900000) (1024K)]
+  0x000001ef49d7d7d0 JavaThread "Attach Listener"            daemon [_thread_blocked, id=4068, stack(0x0000001e8b900000,0x0000001e8ba00000) (1024K)]
+  0x000001ef49d80db0 JavaThread "Service Thread"             daemon [_thread_blocked, id=5792, stack(0x0000001e8ba00000,0x0000001e8bb00000) (1024K)]
+  0x000001ef49d8c8f0 JavaThread "Monitor Deflation Thread"   daemon [_thread_blocked, id=23416, stack(0x0000001e8bb00000,0x0000001e8bc00000) (1024K)]
+  0x000001ef49d97530 JavaThread "C2 CompilerThread0"         daemon [_thread_blocked, id=23160, stack(0x0000001e8bc00000,0x0000001e8bd00000) (1024K)]
+  0x000001ef49d9c000 JavaThread "C1 CompilerThread0"         daemon [_thread_blocked, id=12560, stack(0x0000001e8bd00000,0x0000001e8be00000) (1024K)]
+  0x000001ef8f098a70 JavaThread "C1 CompilerThread1"         daemon [_thread_blocked, id=20048, stack(0x0000001e8be00000,0x0000001e8bf00000) (1024K)]
+  0x000001ef8f140940 JavaThread "C1 CompilerThread2"         daemon [_thread_blocked, id=22992, stack(0x0000001e8bf00000,0x0000001e8c000000) (1024K)]
+  0x000001ef8f1451b0 JavaThread "C1 CompilerThread3"         daemon [_thread_blocked, id=3012, stack(0x0000001e8c000000,0x0000001e8c100000) (1024K)]
+  0x000001ef8f1482b0 JavaThread "C2 CompilerThread1"         daemon [_thread_blocked, id=6244, stack(0x0000001e8c100000,0x0000001e8c200000) (1024K)]
+  0x000001ef8f175060 JavaThread "C2 CompilerThread2"         daemon [_thread_blocked, id=8108, stack(0x0000001e8c200000,0x0000001e8c300000) (1024K)]
+  0x000001ef8f238b00 JavaThread "Common-Cleaner"             daemon [_thread_blocked, id=23224, stack(0x0000001e8c300000,0x0000001e8c400000) (1024K)]
+  0x000001ef8f2a4d80 JavaThread "Monitor Ctrl-Break"         daemon [_thread_in_native, id=11096, stack(0x0000001e8c400000,0x0000001e8c500000) (1024K)]
+  0x000001ef8f2a9800 JavaThread "Notification Thread"        daemon [_thread_blocked, id=17956, stack(0x0000001e8c500000,0x0000001e8c600000) (1024K)]
+Total: 17
+
+Other Threads:
+  0x000001ef49d58880 VMThread "VM Thread"                           [id=20692, stack(0x0000001e8b500000,0x0000001e8b600000) (1024K)]
+  0x000001ef49d47830 WatcherThread "VM Periodic Task Thread"        [id=16472, stack(0x0000001e8b400000,0x0000001e8b500000) (1024K)]
+  0x000001ef2ca6b070 WorkerThread "GC Thread#0"                     [id=8816, stack(0x0000001e8af00000,0x0000001e8b000000) (1024K)]
+  0x000001ef2ca7b620 ConcurrentGCThread "G1 Main Marker"            [id=11328, stack(0x0000001e8b000000,0x0000001e8b100000) (1024K)]
+  0x000001ef2ca7cfb0 WorkerThread "G1 Conc#0"                       [id=16716, stack(0x0000001e8b100000,0x0000001e8b200000) (1024K)]
+  0x000001ef49c181c0 ConcurrentGCThread "G1 Refine#0"               [id=4788, stack(0x0000001e8b200000,0x0000001e8b300000) (1024K)]
+  0x000001ef49c189f0 ConcurrentGCThread "G1 Service"                [id=10112, stack(0x0000001e8b300000,0x0000001e8b400000) (1024K)]
+Total: 7
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000085200000, size: 1966 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x000001ef4a000000-0x000001ef4ac90000-0x000001ef4ac90000), size 13172736, SharedBaseAddress: 0x000001ef4a000000, ArchiveRelocationMode: 1.
+Compressed class space mapped at: 0x000001ef4b000000-0x000001ef8b000000, reserved size: 1073741824
+Narrow klass base: 0x000001ef4a000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 5 size 8 Array Of Cards #cards 12 size 40 Howl #buckets 4 coarsen threshold 1843 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 2048
+ CPUs: 16 total, 16 available
+ Memory: 7859M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Enabled (32-bit)
+ Heap Region Size: 1M
+ Heap Min Capacity: 8M
+ Heap Initial Capacity: 124M
+ Heap Max Capacity: 1966M
+ Pre-touch: Disabled
+ Parallel Workers: 13
+ Concurrent Workers: 3
+ Concurrent Refinement Workers: 13
+ Periodic GC: Disabled
+
+Heap:
+ garbage-first heap   total 126976K, used 6144K [0x0000000085200000, 0x0000000100000000)
+  region size 1024K, 7 young (7168K), 0 survivors (0K)
+ Metaspace       used 2689K, committed 2880K, reserved 1114112K
+  class space    used 212K, committed 320K, reserved 1048576K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, TAMS=top-at-mark-start, PB=parsable bottom
+|   0|0x0000000085200000, 0x0000000085200000, 0x0000000085300000|  0%| F|  |TAMS 0x0000000085200000| PB 0x0000000085200000| Untracked 
+|   1|0x0000000085300000, 0x0000000085300000, 0x0000000085400000|  0%| F|  |TAMS 0x0000000085300000| PB 0x0000000085300000| Untracked 
+|   2|0x0000000085400000, 0x0000000085400000, 0x0000000085500000|  0%| F|  |TAMS 0x0000000085400000| PB 0x0000000085400000| Untracked 
+|   3|0x0000000085500000, 0x0000000085500000, 0x0000000085600000|  0%| F|  |TAMS 0x0000000085500000| PB 0x0000000085500000| Untracked 
+|   4|0x0000000085600000, 0x0000000085600000, 0x0000000085700000|  0%| F|  |TAMS 0x0000000085600000| PB 0x0000000085600000| Untracked 
+|   5|0x0000000085700000, 0x0000000085700000, 0x0000000085800000|  0%| F|  |TAMS 0x0000000085700000| PB 0x0000000085700000| Untracked 
+|   6|0x0000000085800000, 0x0000000085800000, 0x0000000085900000|  0%| F|  |TAMS 0x0000000085800000| PB 0x0000000085800000| Untracked 
+|   7|0x0000000085900000, 0x0000000085900000, 0x0000000085a00000|  0%| F|  |TAMS 0x0000000085900000| PB 0x0000000085900000| Untracked 
+|   8|0x0000000085a00000, 0x0000000085a00000, 0x0000000085b00000|  0%| F|  |TAMS 0x0000000085a00000| PB 0x0000000085a00000| Untracked 
+|   9|0x0000000085b00000, 0x0000000085b00000, 0x0000000085c00000|  0%| F|  |TAMS 0x0000000085b00000| PB 0x0000000085b00000| Untracked 
+|  10|0x0000000085c00000, 0x0000000085c00000, 0x0000000085d00000|  0%| F|  |TAMS 0x0000000085c00000| PB 0x0000000085c00000| Untracked 
+|  11|0x0000000085d00000, 0x0000000085d00000, 0x0000000085e00000|  0%| F|  |TAMS 0x0000000085d00000| PB 0x0000000085d00000| Untracked 
+|  12|0x0000000085e00000, 0x0000000085e00000, 0x0000000085f00000|  0%| F|  |TAMS 0x0000000085e00000| PB 0x0000000085e00000| Untracked 
+|  13|0x0000000085f00000, 0x0000000085f00000, 0x0000000086000000|  0%| F|  |TAMS 0x0000000085f00000| PB 0x0000000085f00000| Untracked 
+|  14|0x0000000086000000, 0x0000000086000000, 0x0000000086100000|  0%| F|  |TAMS 0x0000000086000000| PB 0x0000000086000000| Untracked 
+|  15|0x0000000086100000, 0x0000000086100000, 0x0000000086200000|  0%| F|  |TAMS 0x0000000086100000| PB 0x0000000086100000| Untracked 
+|  16|0x0000000086200000, 0x0000000086200000, 0x0000000086300000|  0%| F|  |TAMS 0x0000000086200000| PB 0x0000000086200000| Untracked 
+|  17|0x0000000086300000, 0x0000000086300000, 0x0000000086400000|  0%| F|  |TAMS 0x0000000086300000| PB 0x0000000086300000| Untracked 
+|  18|0x0000000086400000, 0x0000000086400000, 0x0000000086500000|  0%| F|  |TAMS 0x0000000086400000| PB 0x0000000086400000| Untracked 
+|  19|0x0000000086500000, 0x0000000086500000, 0x0000000086600000|  0%| F|  |TAMS 0x0000000086500000| PB 0x0000000086500000| Untracked 
+|  20|0x0000000086600000, 0x0000000086600000, 0x0000000086700000|  0%| F|  |TAMS 0x0000000086600000| PB 0x0000000086600000| Untracked 
+|  21|0x0000000086700000, 0x0000000086700000, 0x0000000086800000|  0%| F|  |TAMS 0x0000000086700000| PB 0x0000000086700000| Untracked 
+|  22|0x0000000086800000, 0x0000000086800000, 0x0000000086900000|  0%| F|  |TAMS 0x0000000086800000| PB 0x0000000086800000| Untracked 
+|  23|0x0000000086900000, 0x0000000086900000, 0x0000000086a00000|  0%| F|  |TAMS 0x0000000086900000| PB 0x0000000086900000| Untracked 
+|  24|0x0000000086a00000, 0x0000000086a00000, 0x0000000086b00000|  0%| F|  |TAMS 0x0000000086a00000| PB 0x0000000086a00000| Untracked 
+|  25|0x0000000086b00000, 0x0000000086b00000, 0x0000000086c00000|  0%| F|  |TAMS 0x0000000086b00000| PB 0x0000000086b00000| Untracked 
+|  26|0x0000000086c00000, 0x0000000086c00000, 0x0000000086d00000|  0%| F|  |TAMS 0x0000000086c00000| PB 0x0000000086c00000| Untracked 
+|  27|0x0000000086d00000, 0x0000000086d00000, 0x0000000086e00000|  0%| F|  |TAMS 0x0000000086d00000| PB 0x0000000086d00000| Untracked 
+|  28|0x0000000086e00000, 0x0000000086e00000, 0x0000000086f00000|  0%| F|  |TAMS 0x0000000086e00000| PB 0x0000000086e00000| Untracked 
+|  29|0x0000000086f00000, 0x0000000086f00000, 0x0000000087000000|  0%| F|  |TAMS 0x0000000086f00000| PB 0x0000000086f00000| Untracked 
+|  30|0x0000000087000000, 0x0000000087000000, 0x0000000087100000|  0%| F|  |TAMS 0x0000000087000000| PB 0x0000000087000000| Untracked 
+|  31|0x0000000087100000, 0x0000000087100000, 0x0000000087200000|  0%| F|  |TAMS 0x0000000087100000| PB 0x0000000087100000| Untracked 
+|  32|0x0000000087200000, 0x0000000087200000, 0x0000000087300000|  0%| F|  |TAMS 0x0000000087200000| PB 0x0000000087200000| Untracked 
+|  33|0x0000000087300000, 0x0000000087300000, 0x0000000087400000|  0%| F|  |TAMS 0x0000000087300000| PB 0x0000000087300000| Untracked 
+|  34|0x0000000087400000, 0x0000000087400000, 0x0000000087500000|  0%| F|  |TAMS 0x0000000087400000| PB 0x0000000087400000| Untracked 
+|  35|0x0000000087500000, 0x0000000087500000, 0x0000000087600000|  0%| F|  |TAMS 0x0000000087500000| PB 0x0000000087500000| Untracked 
+|  36|0x0000000087600000, 0x0000000087600000, 0x0000000087700000|  0%| F|  |TAMS 0x0000000087600000| PB 0x0000000087600000| Untracked 
+|  37|0x0000000087700000, 0x0000000087700000, 0x0000000087800000|  0%| F|  |TAMS 0x0000000087700000| PB 0x0000000087700000| Untracked 
+|  38|0x0000000087800000, 0x0000000087800000, 0x0000000087900000|  0%| F|  |TAMS 0x0000000087800000| PB 0x0000000087800000| Untracked 
+|  39|0x0000000087900000, 0x0000000087900000, 0x0000000087a00000|  0%| F|  |TAMS 0x0000000087900000| PB 0x0000000087900000| Untracked 
+|  40|0x0000000087a00000, 0x0000000087a00000, 0x0000000087b00000|  0%| F|  |TAMS 0x0000000087a00000| PB 0x0000000087a00000| Untracked 
+|  41|0x0000000087b00000, 0x0000000087b00000, 0x0000000087c00000|  0%| F|  |TAMS 0x0000000087b00000| PB 0x0000000087b00000| Untracked 
+|  42|0x0000000087c00000, 0x0000000087c00000, 0x0000000087d00000|  0%| F|  |TAMS 0x0000000087c00000| PB 0x0000000087c00000| Untracked 
+|  43|0x0000000087d00000, 0x0000000087d00000, 0x0000000087e00000|  0%| F|  |TAMS 0x0000000087d00000| PB 0x0000000087d00000| Untracked 
+|  44|0x0000000087e00000, 0x0000000087e00000, 0x0000000087f00000|  0%| F|  |TAMS 0x0000000087e00000| PB 0x0000000087e00000| Untracked 
+|  45|0x0000000087f00000, 0x0000000087f00000, 0x0000000088000000|  0%| F|  |TAMS 0x0000000087f00000| PB 0x0000000087f00000| Untracked 
+|  46|0x0000000088000000, 0x0000000088000000, 0x0000000088100000|  0%| F|  |TAMS 0x0000000088000000| PB 0x0000000088000000| Untracked 
+|  47|0x0000000088100000, 0x0000000088100000, 0x0000000088200000|  0%| F|  |TAMS 0x0000000088100000| PB 0x0000000088100000| Untracked 
+|  48|0x0000000088200000, 0x0000000088200000, 0x0000000088300000|  0%| F|  |TAMS 0x0000000088200000| PB 0x0000000088200000| Untracked 
+|  49|0x0000000088300000, 0x0000000088300000, 0x0000000088400000|  0%| F|  |TAMS 0x0000000088300000| PB 0x0000000088300000| Untracked 
+|  50|0x0000000088400000, 0x0000000088400000, 0x0000000088500000|  0%| F|  |TAMS 0x0000000088400000| PB 0x0000000088400000| Untracked 
+|  51|0x0000000088500000, 0x0000000088500000, 0x0000000088600000|  0%| F|  |TAMS 0x0000000088500000| PB 0x0000000088500000| Untracked 
+|  52|0x0000000088600000, 0x0000000088600000, 0x0000000088700000|  0%| F|  |TAMS 0x0000000088600000| PB 0x0000000088600000| Untracked 
+|  53|0x0000000088700000, 0x0000000088700000, 0x0000000088800000|  0%| F|  |TAMS 0x0000000088700000| PB 0x0000000088700000| Untracked 
+|  54|0x0000000088800000, 0x0000000088800000, 0x0000000088900000|  0%| F|  |TAMS 0x0000000088800000| PB 0x0000000088800000| Untracked 
+|  55|0x0000000088900000, 0x0000000088900000, 0x0000000088a00000|  0%| F|  |TAMS 0x0000000088900000| PB 0x0000000088900000| Untracked 
+|  56|0x0000000088a00000, 0x0000000088a00000, 0x0000000088b00000|  0%| F|  |TAMS 0x0000000088a00000| PB 0x0000000088a00000| Untracked 
+|  57|0x0000000088b00000, 0x0000000088b00000, 0x0000000088c00000|  0%| F|  |TAMS 0x0000000088b00000| PB 0x0000000088b00000| Untracked 
+|  58|0x0000000088c00000, 0x0000000088c00000, 0x0000000088d00000|  0%| F|  |TAMS 0x0000000088c00000| PB 0x0000000088c00000| Untracked 
+|  59|0x0000000088d00000, 0x0000000088d00000, 0x0000000088e00000|  0%| F|  |TAMS 0x0000000088d00000| PB 0x0000000088d00000| Untracked 
+|  60|0x0000000088e00000, 0x0000000088e00000, 0x0000000088f00000|  0%| F|  |TAMS 0x0000000088e00000| PB 0x0000000088e00000| Untracked 
+|  61|0x0000000088f00000, 0x0000000088f00000, 0x0000000089000000|  0%| F|  |TAMS 0x0000000088f00000| PB 0x0000000088f00000| Untracked 
+|  62|0x0000000089000000, 0x0000000089000000, 0x0000000089100000|  0%| F|  |TAMS 0x0000000089000000| PB 0x0000000089000000| Untracked 
+|  63|0x0000000089100000, 0x0000000089100000, 0x0000000089200000|  0%| F|  |TAMS 0x0000000089100000| PB 0x0000000089100000| Untracked 
+|  64|0x0000000089200000, 0x0000000089200000, 0x0000000089300000|  0%| F|  |TAMS 0x0000000089200000| PB 0x0000000089200000| Untracked 
+|  65|0x0000000089300000, 0x0000000089300000, 0x0000000089400000|  0%| F|  |TAMS 0x0000000089300000| PB 0x0000000089300000| Untracked 
+|  66|0x0000000089400000, 0x0000000089400000, 0x0000000089500000|  0%| F|  |TAMS 0x0000000089400000| PB 0x0000000089400000| Untracked 
+|  67|0x0000000089500000, 0x0000000089500000, 0x0000000089600000|  0%| F|  |TAMS 0x0000000089500000| PB 0x0000000089500000| Untracked 
+|  68|0x0000000089600000, 0x0000000089600000, 0x0000000089700000|  0%| F|  |TAMS 0x0000000089600000| PB 0x0000000089600000| Untracked 
+|  69|0x0000000089700000, 0x0000000089700000, 0x0000000089800000|  0%| F|  |TAMS 0x0000000089700000| PB 0x0000000089700000| Untracked 
+|  70|0x0000000089800000, 0x0000000089800000, 0x0000000089900000|  0%| F|  |TAMS 0x0000000089800000| PB 0x0000000089800000| Untracked 
+|  71|0x0000000089900000, 0x0000000089900000, 0x0000000089a00000|  0%| F|  |TAMS 0x0000000089900000| PB 0x0000000089900000| Untracked 
+|  72|0x0000000089a00000, 0x0000000089a00000, 0x0000000089b00000|  0%| F|  |TAMS 0x0000000089a00000| PB 0x0000000089a00000| Untracked 
+|  73|0x0000000089b00000, 0x0000000089b00000, 0x0000000089c00000|  0%| F|  |TAMS 0x0000000089b00000| PB 0x0000000089b00000| Untracked 
+|  74|0x0000000089c00000, 0x0000000089c00000, 0x0000000089d00000|  0%| F|  |TAMS 0x0000000089c00000| PB 0x0000000089c00000| Untracked 
+|  75|0x0000000089d00000, 0x0000000089d00000, 0x0000000089e00000|  0%| F|  |TAMS 0x0000000089d00000| PB 0x0000000089d00000| Untracked 
+|  76|0x0000000089e00000, 0x0000000089e00000, 0x0000000089f00000|  0%| F|  |TAMS 0x0000000089e00000| PB 0x0000000089e00000| Untracked 
+|  77|0x0000000089f00000, 0x0000000089f00000, 0x000000008a000000|  0%| F|  |TAMS 0x0000000089f00000| PB 0x0000000089f00000| Untracked 
+|  78|0x000000008a000000, 0x000000008a000000, 0x000000008a100000|  0%| F|  |TAMS 0x000000008a000000| PB 0x000000008a000000| Untracked 
+|  79|0x000000008a100000, 0x000000008a100000, 0x000000008a200000|  0%| F|  |TAMS 0x000000008a100000| PB 0x000000008a100000| Untracked 
+|  80|0x000000008a200000, 0x000000008a200000, 0x000000008a300000|  0%| F|  |TAMS 0x000000008a200000| PB 0x000000008a200000| Untracked 
+|  81|0x000000008a300000, 0x000000008a300000, 0x000000008a400000|  0%| F|  |TAMS 0x000000008a300000| PB 0x000000008a300000| Untracked 
+|  82|0x000000008a400000, 0x000000008a400000, 0x000000008a500000|  0%| F|  |TAMS 0x000000008a400000| PB 0x000000008a400000| Untracked 
+|  83|0x000000008a500000, 0x000000008a500000, 0x000000008a600000|  0%| F|  |TAMS 0x000000008a500000| PB 0x000000008a500000| Untracked 
+|  84|0x000000008a600000, 0x000000008a600000, 0x000000008a700000|  0%| F|  |TAMS 0x000000008a600000| PB 0x000000008a600000| Untracked 
+|  85|0x000000008a700000, 0x000000008a700000, 0x000000008a800000|  0%| F|  |TAMS 0x000000008a700000| PB 0x000000008a700000| Untracked 
+|  86|0x000000008a800000, 0x000000008a800000, 0x000000008a900000|  0%| F|  |TAMS 0x000000008a800000| PB 0x000000008a800000| Untracked 
+|  87|0x000000008a900000, 0x000000008a900000, 0x000000008aa00000|  0%| F|  |TAMS 0x000000008a900000| PB 0x000000008a900000| Untracked 
+|  88|0x000000008aa00000, 0x000000008aa00000, 0x000000008ab00000|  0%| F|  |TAMS 0x000000008aa00000| PB 0x000000008aa00000| Untracked 
+|  89|0x000000008ab00000, 0x000000008ab00000, 0x000000008ac00000|  0%| F|  |TAMS 0x000000008ab00000| PB 0x000000008ab00000| Untracked 
+|  90|0x000000008ac00000, 0x000000008ac00000, 0x000000008ad00000|  0%| F|  |TAMS 0x000000008ac00000| PB 0x000000008ac00000| Untracked 
+|  91|0x000000008ad00000, 0x000000008ad00000, 0x000000008ae00000|  0%| F|  |TAMS 0x000000008ad00000| PB 0x000000008ad00000| Untracked 
+|  92|0x000000008ae00000, 0x000000008ae00000, 0x000000008af00000|  0%| F|  |TAMS 0x000000008ae00000| PB 0x000000008ae00000| Untracked 
+|  93|0x000000008af00000, 0x000000008af00000, 0x000000008b000000|  0%| F|  |TAMS 0x000000008af00000| PB 0x000000008af00000| Untracked 
+|  94|0x000000008b000000, 0x000000008b000000, 0x000000008b100000|  0%| F|  |TAMS 0x000000008b000000| PB 0x000000008b000000| Untracked 
+|  95|0x000000008b100000, 0x000000008b100000, 0x000000008b200000|  0%| F|  |TAMS 0x000000008b100000| PB 0x000000008b100000| Untracked 
+|  96|0x000000008b200000, 0x000000008b200000, 0x000000008b300000|  0%| F|  |TAMS 0x000000008b200000| PB 0x000000008b200000| Untracked 
+|  97|0x000000008b300000, 0x000000008b300000, 0x000000008b400000|  0%| F|  |TAMS 0x000000008b300000| PB 0x000000008b300000| Untracked 
+|  98|0x000000008b400000, 0x000000008b400000, 0x000000008b500000|  0%| F|  |TAMS 0x000000008b400000| PB 0x000000008b400000| Untracked 
+|  99|0x000000008b500000, 0x000000008b500000, 0x000000008b600000|  0%| F|  |TAMS 0x000000008b500000| PB 0x000000008b500000| Untracked 
+| 100|0x000000008b600000, 0x000000008b600000, 0x000000008b700000|  0%| F|  |TAMS 0x000000008b600000| PB 0x000000008b600000| Untracked 
+| 101|0x000000008b700000, 0x000000008b700000, 0x000000008b800000|  0%| F|  |TAMS 0x000000008b700000| PB 0x000000008b700000| Untracked 
+| 102|0x000000008b800000, 0x000000008b800000, 0x000000008b900000|  0%| F|  |TAMS 0x000000008b800000| PB 0x000000008b800000| Untracked 
+| 103|0x000000008b900000, 0x000000008b900000, 0x000000008ba00000|  0%| F|  |TAMS 0x000000008b900000| PB 0x000000008b900000| Untracked 
+| 104|0x000000008ba00000, 0x000000008ba00000, 0x000000008bb00000|  0%| F|  |TAMS 0x000000008ba00000| PB 0x000000008ba00000| Untracked 
+| 105|0x000000008bb00000, 0x000000008bb00000, 0x000000008bc00000|  0%| F|  |TAMS 0x000000008bb00000| PB 0x000000008bb00000| Untracked 
+| 106|0x000000008bc00000, 0x000000008bc00000, 0x000000008bd00000|  0%| F|  |TAMS 0x000000008bc00000| PB 0x000000008bc00000| Untracked 
+| 107|0x000000008bd00000, 0x000000008bd00000, 0x000000008be00000|  0%| F|  |TAMS 0x000000008bd00000| PB 0x000000008bd00000| Untracked 
+| 108|0x000000008be00000, 0x000000008be00000, 0x000000008bf00000|  0%| F|  |TAMS 0x000000008be00000| PB 0x000000008be00000| Untracked 
+| 109|0x000000008bf00000, 0x000000008bf00000, 0x000000008c000000|  0%| F|  |TAMS 0x000000008bf00000| PB 0x000000008bf00000| Untracked 
+| 110|0x000000008c000000, 0x000000008c000000, 0x000000008c100000|  0%| F|  |TAMS 0x000000008c000000| PB 0x000000008c000000| Untracked 
+| 111|0x000000008c100000, 0x000000008c100000, 0x000000008c200000|  0%| F|  |TAMS 0x000000008c100000| PB 0x000000008c100000| Untracked 
+| 112|0x000000008c200000, 0x000000008c200000, 0x000000008c300000|  0%| F|  |TAMS 0x000000008c200000| PB 0x000000008c200000| Untracked 
+| 113|0x000000008c300000, 0x000000008c300000, 0x000000008c400000|  0%| F|  |TAMS 0x000000008c300000| PB 0x000000008c300000| Untracked 
+| 114|0x000000008c400000, 0x000000008c400000, 0x000000008c500000|  0%| F|  |TAMS 0x000000008c400000| PB 0x000000008c400000| Untracked 
+| 115|0x000000008c500000, 0x000000008c500000, 0x000000008c600000|  0%| F|  |TAMS 0x000000008c500000| PB 0x000000008c500000| Untracked 
+| 116|0x000000008c600000, 0x000000008c600000, 0x000000008c700000|  0%| F|  |TAMS 0x000000008c600000| PB 0x000000008c600000| Untracked 
+| 117|0x000000008c700000, 0x000000008c800000, 0x000000008c800000|100%| E|  |TAMS 0x000000008c700000| PB 0x000000008c700000| Complete 
+| 118|0x000000008c800000, 0x000000008c900000, 0x000000008c900000|100%| E|CS|TAMS 0x000000008c800000| PB 0x000000008c800000| Complete 
+| 119|0x000000008c900000, 0x000000008ca00000, 0x000000008ca00000|100%| E|CS|TAMS 0x000000008c900000| PB 0x000000008c900000| Complete 
+| 120|0x000000008ca00000, 0x000000008cb00000, 0x000000008cb00000|100%| E|CS|TAMS 0x000000008ca00000| PB 0x000000008ca00000| Complete 
+| 121|0x000000008cb00000, 0x000000008cc00000, 0x000000008cc00000|100%| E|CS|TAMS 0x000000008cb00000| PB 0x000000008cb00000| Complete 
+| 122|0x000000008cc00000, 0x000000008cd00000, 0x000000008cd00000|100%| E|CS|TAMS 0x000000008cc00000| PB 0x000000008cc00000| Complete 
+| 123|0x000000008cd00000, 0x000000008ce00000, 0x000000008ce00000|100%| E|CS|TAMS 0x000000008cd00000| PB 0x000000008cd00000| Complete 
+
+Card table byte_map: [0x000001ef44b30000,0x000001ef44f10000] _byte_map_base: 0x000001ef44707000
+
+Marking Bits: (CMBitMap*) 0x000001ef2ca6b780
+ Bits: [0x000001ef44f10000, 0x000001ef46dc8000)
+
+Polling page: 0x000001ef2a9f0000
+
+Metaspace:
+
+Usage:
+  Non-class:      2.42 MB used.
+      Class:    212.52 KB used.
+       Both:      2.63 MB used.
+
+Virtual space:
+  Non-class space:       64.00 MB reserved,       2.50 MB (  4%) committed,  1 nodes.
+      Class space:        1.00 GB reserved,     320.00 KB ( <1%) committed,  1 nodes.
+             Both:        1.06 GB reserved,       2.81 MB ( <1%) committed. 
+
+Chunk freelists:
+   Non-Class:  11.27 MB
+       Class:  15.67 MB
+        Both:  26.93 MB
+
+MaxMetaspaceSize: unlimited
+CompressedClassSpaceSize: 1.00 GB
+Initial GC threshold: 21.00 MB
+Current GC threshold: 21.00 MB
+CDS: on
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 8388608.
+ - enlarge_chunks_in_place: 1.
+ - use_allocation_guard: 0.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 0.
+num_arena_births: 76.
+num_arena_deaths: 0.
+num_vsnodes_births: 2.
+num_vsnodes_deaths: 0.
+num_space_committed: 45.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 0.
+num_chunks_taken_from_freelist: 126.
+num_chunk_merges: 0.
+num_chunk_splits: 78.
+num_chunks_enlarged: 45.
+num_inconsistent_stats: 0.
+
+CodeHeap 'non-profiled nmethods': size=119168Kb used=184Kb max_used=184Kb free=118983Kb
+ bounds [0x000001ef3ca60000, 0x000001ef3ccd0000, 0x000001ef43ec0000]
+CodeHeap 'profiled nmethods': size=119104Kb used=795Kb max_used=795Kb free=118308Kb
+ bounds [0x000001ef34ec0000, 0x000001ef35130000, 0x000001ef3c310000]
+CodeHeap 'non-nmethods': size=7488Kb used=3068Kb max_used=3081Kb free=4419Kb
+ bounds [0x000001ef3c310000, 0x000001ef3c620000, 0x000001ef3ca60000]
+ total_blobs=1056 nmethods=574 adapters=384
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+Compilation events (20 events):
+Event: 0.209 Thread 0x000001ef8f1451b0 nmethod 559 0x000001ef34f83510 code [0x000001ef34f836c0, 0x000001ef34f83810]
+Event: 0.209 Thread 0x000001ef8f140940  561       3       java.util.regex.Pattern::peek (26 bytes)
+Event: 0.209 Thread 0x000001ef49d9c000 nmethod 560 0x000001ef34f83890 code [0x000001ef34f83a80, 0x000001ef34f83dd8]
+Event: 0.209 Thread 0x000001ef8f098a70  562       3       sun.invoke.util.Wrapper::forPrimitiveType (122 bytes)
+Event: 0.209 Thread 0x000001ef8f140940 nmethod 561 0x000001ef34f83f10 code [0x000001ef34f840c0, 0x000001ef34f84320]
+Event: 0.209 Thread 0x000001ef8f140940  564       3       java.lang.invoke.MemberName::<init> (50 bytes)
+Event: 0.209 Thread 0x000001ef8f098a70 nmethod 562 0x000001ef34f84490 code [0x000001ef34f84760, 0x000001ef34f85280]
+Event: 0.210 Thread 0x000001ef8f140940 nmethod 564 0x000001ef34f85590 code [0x000001ef34f85780, 0x000001ef34f85aa8]
+Event: 0.210 Thread 0x000001ef8f098a70  568       1       java.security.CodeSource::getLocationNoFragString (5 bytes)
+Event: 0.210 Thread 0x000001ef8f098a70 nmethod 568 0x000001ef3ca8d590 code [0x000001ef3ca8d720, 0x000001ef3ca8d7e8]
+Event: 0.211 Thread 0x000001ef8f098a70  569       3       java.util.concurrent.ConcurrentHashMap$Node::<init> (14 bytes)
+Event: 0.211 Thread 0x000001ef8f098a70 nmethod 569 0x000001ef34f85c10 code [0x000001ef34f85dc0, 0x000001ef34f860a8]
+Event: 0.211 Thread 0x000001ef8f140940  571       3       java.lang.Integer::toUnsignedLong (7 bytes)
+Event: 0.211 Thread 0x000001ef49d9c000  572       3       sun.misc.Unsafe::putLong (11 bytes)
+Event: 0.211 Thread 0x000001ef8f098a70  573       3       org.lwjgl.system.MemoryUtil::memPutAddress (29 bytes)
+Event: 0.211 Thread 0x000001ef8f140940 nmethod 571 0x000001ef34f86190 code [0x000001ef34f86320, 0x000001ef34f86420]
+Event: 0.211 Thread 0x000001ef49d9c000 nmethod 572 0x000001ef34f86490 code [0x000001ef34f86620, 0x000001ef34f86730]
+Event: 0.211 Thread 0x000001ef8f098a70 nmethod 573 0x000001ef34f86810 code [0x000001ef34f869c0, 0x000001ef34f86bb8]
+Event: 0.211 Thread 0x000001ef8f175060  574       4       java.lang.Integer::toUnsignedLong (7 bytes)
+Event: 0.211 Thread 0x000001ef8f1482b0  575       4       sun.misc.Unsafe::putLong (11 bytes)
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (12 events):
+Event: 0.012 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\java.dll
+Event: 0.042 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\jsvml.dll
+Event: 0.070 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\zip.dll
+Event: 0.074 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\instrument.dll
+Event: 0.078 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\net.dll
+Event: 0.080 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\nio.dll
+Event: 0.082 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\zip.dll
+Event: 0.095 Loaded shared library C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\bin\breakgen64.dll
+Event: 0.103 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\extnet.dll
+Event: 0.123 Loaded shared library C:\Program Files\Java\jdk-21.0.10\bin\jimage.dll
+Event: 0.142 Loaded shared library C:\Users\figue\AppData\Local\Temp\lwjgl_figue\3.3.3+5\x64\lwjgl.dll
+Event: 0.184 Loaded shared library C:\Users\figue\AppData\Local\Temp\lwjgl_figue\3.3.3+5\x64\lwjgl_opengl.dll
+
+Deoptimization events (10 events):
+Event: 0.096 Thread 0x000001ef2a8432c0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x000001ef3ca71c60 relative=0x00000000000000c0
+Event: 0.096 Thread 0x000001ef2a8432c0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x000001ef3ca71c60 method=java.lang.String.isLatin1()Z @ 10 c2
+Event: 0.096 Thread 0x000001ef2a8432c0 DEOPT PACKING pc=0x000001ef3ca71c60 sp=0x0000001e8aeff1a0
+Event: 0.096 Thread 0x000001ef2a8432c0 DEOPT UNPACKING pc=0x000001ef3c3646a2 sp=0x0000001e8aeff0e0 mode 2
+Event: 0.164 Thread 0x000001ef2a8432c0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x000001ef3ca70234 relative=0x0000000000000a54
+Event: 0.164 Thread 0x000001ef2a8432c0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x000001ef3ca70234 method=java.util.HashMap.putVal(ILjava/lang/Object;Ljava/lang/Object;ZZ)Ljava/lang/Object; @ 181 c2
+Event: 0.164 Thread 0x000001ef2a8432c0 DEOPT PACKING pc=0x000001ef3ca70234 sp=0x0000001e8aefce50
+Event: 0.164 Thread 0x000001ef2a8432c0 DEOPT UNPACKING pc=0x000001ef3c3646a2 sp=0x0000001e8aefce10 mode 2
+Event: 0.208 Thread 0x000001ef2a8432c0 DEOPT PACKING pc=0x000001ef34ee9028 sp=0x0000001e8aefc9e0
+Event: 0.208 Thread 0x000001ef2a8432c0 DEOPT UNPACKING pc=0x000001ef3c364e42 sp=0x0000001e8aefbe00 mode 0
+
+Classes loaded (20 events):
+Event: 0.192 Loading class java/nio/DirectFloatBufferU
+Event: 0.192 Loading class java/nio/DirectFloatBufferU done
+Event: 0.192 Loading class java/nio/DirectDoubleBufferU
+Event: 0.192 Loading class java/nio/DirectDoubleBufferU done
+Event: 0.192 Loading class sun/misc/Unsafe
+Event: 0.192 Loading class sun/misc/Unsafe done
+Event: 0.193 Loading class java/lang/invoke/DirectMethodHandle$StaticAccessor
+Event: 0.193 Loading class java/lang/invoke/DirectMethodHandle$StaticAccessor done
+Event: 0.194 Loading class java/util/function/LongPredicate
+Event: 0.194 Loading class java/util/function/LongPredicate done
+Event: 0.196 Loading class java/lang/foreign/MemorySegment
+Event: 0.196 Loading class java/lang/foreign/MemorySegment done
+Event: 0.199 Loading class java/nio/InvalidMarkException
+Event: 0.200 Loading class java/nio/InvalidMarkException done
+Event: 0.200 Loading class java/nio/BufferUnderflowException
+Event: 0.200 Loading class java/nio/BufferUnderflowException done
+Event: 0.201 Loading class java/lang/IndexOutOfBoundsException
+Event: 0.201 Loading class java/lang/IndexOutOfBoundsException done
+Event: 0.210 Loading class java/util/Formatter$FixedString
+Event: 0.210 Loading class java/util/Formatter$FixedString done
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (20 events):
+Event: 0.107 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c922680}: 'void java.lang.System.load(java.lang.String, java.lang.Class)'> (0x000000008c922680) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.107 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c923050}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x000000008c923050) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.108 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c930b40}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, java.lang.Object, int)'> (0x000000008c930b40) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.110 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c93c168}: 'void java.lang.invoke.DelegatingMethodHandle$Holder.delegate(java.lang.Object, java.lang.Object, int, java.lang.Object)'> (0x000000008c93c168) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.110 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c93fe58}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x000000008c93fe58) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.113 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c9597f0}: 'void java.lang.System.loadLibrary(java.lang.String, java.lang.Class)'> (0x000000008c9597f0) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.122 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c8982d8}: 'void java.lang.System.load(java.lang.String, java.lang.Class)'> (0x000000008c8982d8) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.122 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c89ac70}: 'void java.lang.System.loadLibrary(java.lang.String, java.lang.Class)'> (0x000000008c89ac70) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.140 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c8c7c00}> (0x000000008c8c7c00) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.140 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c8c8150}> (0x000000008c8c8150) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.182 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c73f4e0}> (0x000000008c73f4e0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.182 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c73f880}> (0x000000008c73f880) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.187 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c7479b8}> (0x000000008c7479b8) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.187 Thread 0x000001ef2a8432c0 Exception <a 'sun/nio/fs/WindowsException'{0x000000008c747c88}> (0x000000008c747c88) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 0.195 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7943d8}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, int, long)'> (0x000000008c7943d8) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.195 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7996d0}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, int)'> (0x000000008c7996d0) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.198 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7a7cc0}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, long, long)'> (0x000000008c7a7cc0) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.198 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7ad548}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, long)'> (0x000000008c7ad548) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.198 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7b1728}: 'java.lang.Object java.lang.invoke.Invokers$Holder.linkToTargetMethod(java.lang.Object, long, java.lang.Object)'> (0x000000008c7b1728) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 0.199 Thread 0x000001ef2a8432c0 Exception <a 'java/lang/NoSuchMethodError'{0x000000008c7b87d0}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, java.lang.Object, long)'> (0x000000008c7b87d0) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (17 events):
+Event: 0.028 Thread 0x000001ef2a8432c0 Thread added: 0x000001ef2a8432c0
+Event: 0.040 Thread 0x000001ef49d721a0 Thread added: 0x000001ef49d721a0
+Event: 0.040 Thread 0x000001ef49d78c20 Thread added: 0x000001ef49d78c20
+Event: 0.040 Thread 0x000001ef49d7cd70 Thread added: 0x000001ef49d7cd70
+Event: 0.040 Thread 0x000001ef49d7d7d0 Thread added: 0x000001ef49d7d7d0
+Event: 0.040 Thread 0x000001ef49d80db0 Thread added: 0x000001ef49d80db0
+Event: 0.040 Thread 0x000001ef49d8c8f0 Thread added: 0x000001ef49d8c8f0
+Event: 0.040 Thread 0x000001ef49d97530 Thread added: 0x000001ef49d97530
+Event: 0.040 Thread 0x000001ef49d9c000 Thread added: 0x000001ef49d9c000
+Event: 0.044 Thread 0x000001ef8f098a70 Thread added: 0x000001ef8f098a70
+Event: 0.062 Thread 0x000001ef8f140940 Thread added: 0x000001ef8f140940
+Event: 0.063 Thread 0x000001ef8f1451b0 Thread added: 0x000001ef8f1451b0
+Event: 0.066 Thread 0x000001ef8f1482b0 Thread added: 0x000001ef8f1482b0
+Event: 0.067 Thread 0x000001ef8f175060 Thread added: 0x000001ef8f175060
+Event: 0.076 Thread 0x000001ef8f238b00 Thread added: 0x000001ef8f238b00
+Event: 0.096 Thread 0x000001ef8f2a4d80 Thread added: 0x000001ef8f2a4d80
+Event: 0.096 Thread 0x000001ef8f2a9800 Thread added: 0x000001ef8f2a9800
+
+
+Dynamic libraries:
+0x00007ff7e3b80000 - 0x00007ff7e3b90000 	C:\Program Files\Java\jdk-21.0.10\bin\java.exe
+0x00007ff8e6d80000 - 0x00007ff8e6fe7000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff8e58f0000 - 0x00007ff8e59b9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff8e3880000 - 0x00007ff8e3c74000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff8e49c0000 - 0x00007ff8e4b0b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ff8c6100000 - 0x00007ff8c6119000 	C:\Program Files\Java\jdk-21.0.10\bin\jli.dll
+0x00007ff8cbf40000 - 0x00007ff8cbf5e000 	C:\Program Files\Java\jdk-21.0.10\bin\VCRUNTIME140.dll
+0x00007ff8e6130000 - 0x00007ff8e61e6000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff8e51a0000 - 0x00007ff8e5249000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff8e5840000 - 0x00007ff8e58e7000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff8e6960000 - 0x00007ff8e6a78000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ff8e4fc0000 - 0x00007ff8e5185000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff8e4990000 - 0x00007ff8e49b7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff8c4f50000 - 0x00007ff8c51e3000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8115_none_3e075c82e3354f9c\COMCTL32.dll
+0x00007ff8e4cb0000 - 0x00007ff8e4cdb000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff8e3eb0000 - 0x00007ff8e3fdb000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff8e3fe0000 - 0x00007ff8e4083000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff8d8900000 - 0x00007ff8d890b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff8e4ec0000 - 0x00007ff8e4ef2000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ff8da4a0000 - 0x00007ff8da4ac000 	C:\Program Files\Java\jdk-21.0.10\bin\vcruntime140_1.dll
+0x00007ff8bdb40000 - 0x00007ff8bdbcd000 	C:\Program Files\Java\jdk-21.0.10\bin\msvcp140.dll
+0x00007fffe6540000 - 0x00007fffe7267000 	C:\Program Files\Java\jdk-21.0.10\bin\server\jvm.dll
+0x00007ff8e6b00000 - 0x00007ff8e6b80000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff8d3270000 - 0x00007ff8d32a6000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ff8e3040000 - 0x00007ff8e309e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ff8e3020000 - 0x00007ff8e3034000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ff8e23c0000 - 0x00007ff8e23db000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ff8d9120000 - 0x00007ff8d912a000 	C:\Program Files\Java\jdk-21.0.10\bin\jimage.dll
+0x00007ff8e1460000 - 0x00007ff8e16a2000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ff8e5330000 - 0x00007ff8e56b2000 	C:\WINDOWS\System32\combase.dll
+0x00007ff8e5250000 - 0x00007ff8e5328000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ff8be080000 - 0x00007ff8be0bb000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ff8e3650000 - 0x00007ff8e36f5000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff8de790000 - 0x00007ff8de7a0000 	C:\Program Files\Java\jdk-21.0.10\bin\instrument.dll
+0x00007ff8bcf00000 - 0x00007ff8bcf21000 	C:\Program Files\Java\jdk-21.0.10\bin\java.dll
+0x00007ff8e61f0000 - 0x00007ff8e6957000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ff8e3d40000 - 0x00007ff8e3eaa000 	C:\WINDOWS\System32\wintypes.dll
+0x00007ff8e4090000 - 0x00007ff8e48f8000 	C:\WINDOWS\System32\windows.storage.dll
+0x00007ff8e6030000 - 0x00007ff8e6128000 	C:\WINDOWS\System32\SHCORE.dll
+0x00007ff8e5b20000 - 0x00007ff8e5b86000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007ff8e3570000 - 0x00007ff8e3599000 	C:\WINDOWS\SYSTEM32\profapi.dll
+0x00007ff8b0dc0000 - 0x00007ff8b0e97000 	C:\Program Files\Java\jdk-21.0.10\bin\jsvml.dll
+0x00007ff8bcee0000 - 0x00007ff8bcef8000 	C:\Program Files\Java\jdk-21.0.10\bin\zip.dll
+0x00007ff8c5f60000 - 0x00007ff8c5f71000 	C:\Program Files\Java\jdk-21.0.10\bin\net.dll
+0x00007ff8da320000 - 0x00007ff8da44d000 	C:\WINDOWS\SYSTEM32\WINHTTP.dll
+0x00007ff8e2950000 - 0x00007ff8e29bc000 	C:\WINDOWS\system32\mswsock.dll
+0x00007ff8bdb20000 - 0x00007ff8bdb36000 	C:\Program Files\Java\jdk-21.0.10\bin\nio.dll
+0x00007ff8da470000 - 0x00007ff8da48a000 	C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\bin\breakgen64.dll
+0x00007ff8d66f0000 - 0x00007ff8d66f9000 	C:\Program Files\Java\jdk-21.0.10\bin\extnet.dll
+0x00007ff8bde10000 - 0x00007ff8bde8b000 	C:\Users\figue\AppData\Local\Temp\lwjgl_figue\3.3.3+5\x64\lwjgl.dll
+0x00007ff8c6310000 - 0x00007ff8c636e000 	C:\Users\figue\AppData\Local\Temp\lwjgl_figue\3.3.3+5\x64\lwjgl_opengl.dll
+0x00007ff85a9f0000 - 0x00007ff85aaff000 	C:\WINDOWS\SYSTEM32\opengl32.dll
+0x00007ff8a86d0000 - 0x00007ff8a86fd000 	C:\WINDOWS\SYSTEM32\GLU32.dll
+0x00007ff8e0cc0000 - 0x00007ff8e0d03000 	C:\WINDOWS\SYSTEM32\dxcore.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8115_none_3e075c82e3354f9c;C:\Program Files\Java\jdk-21.0.10\bin\server;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\bin;C:\Users\figue\AppData\Local\Temp\lwjgl_figue\3.3.3+5\x64
+
+VM Arguments:
+jvm_args: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\lib\idea_rt.jar=56961:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.1\bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 
+java_command: zona_fit.Main
+java_class_path (initial): C:\Users\figue\OneDrive\Escritorio\6TO SEMESTRE\Graficacion\ProyectoGraficacion\target\classes;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;C:\Users\figue\.m2\repository\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 12                                        {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 13                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 130023424                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2061500416                                {product} {ergonomic}
+   size_t MaxNewSize                               = 1236271104                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 7602480                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122027880                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122027880                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2061500416                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+PATH=C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Users\figue\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\figue\AppData\Local\Programs\Python\Python312\;C:\Users\figue\AppData\Local\Programs\Python\Launcher\;C:\Users\figue\AppData\Local\Microsoft\WindowsApps;C:\Users\figue\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\figue\AppData\Local\GitHubDesktop\bin;C:\Users\figue\AppData\Local\Microsoft\WinGet\Packages\DenoLand.Deno_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\figue\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-123074-g4e32fb4c2a-win64-gpl/bin;C:\Users\figue\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe;
+USERNAME=figue
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+TMP=C:\Users\figue\AppData\Local\Temp
+TEMP=C:\Users\figue\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.8246)
+OS uptime: 0 days 7:12 hours
+Hyper-V role detected
+
+CPU: total 16 (initial active 16) (8 cores per cpu, 2 threads per core) family 6 model 154 stepping 3 microcode 0x434, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv, serialize, rdtscp, rdpid, fsrm, f16c, cet_ibt, cet_ss
+Processor Information for processor 0
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 1
+  Max Mhz: 2500, Current Mhz: 1532, Mhz Limit: 2500
+Processor Information for processor 2
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 3
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 4
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 5
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 6
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 7
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 8
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 9
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 10
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 11
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 12
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 13
+  Max Mhz: 2500, Current Mhz: 1527, Mhz Limit: 2500
+Processor Information for processor 14
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+Processor Information for processor 15
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+
+Memory: 4k page, system-wide physical 7859M (951M free)
+TotalPageFile size 19859M (AvailPageFile size 3558M)
+current process WorkingSet (physical memory assigned to process): 51M, peak: 51M
+current process commit charge ("private bytes"): 223M, peak: 223M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (21.0.10+8-LTS-217) for windows-amd64 JRE (21.0.10+8-LTS-217), built on 2025-12-18T14:59:28Z by "mach5run" with MS VC++ 17.13 (VS2022)
+
+END.
